@@ -9,14 +9,14 @@ First we gona make text bio with stats and skills
 # Stats
 
 Let's go to wiki and grab stats for MHXA
-Stats |
---- 
-Strength: A|
-Endurance: B
-Agility: B
-Mana: A+
-Luck: C
-NP: A++
+Stats | Rank|
+--- |---|
+Strength| A|
+Endurance| B|
+Agility| B|
+Mana| A+|
+Luck| C|
+NP| A++|
 
 So we need to correlate the Rank of the stat with the value in the table and write it to a certain variable.
 
