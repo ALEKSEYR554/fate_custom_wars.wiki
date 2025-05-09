@@ -7,6 +7,7 @@ So for example let's take make Mysterious Heroine X (Alter)
 First we gona make text bio with stats and skills
 
 # Stats
+
 Let's go to wiki and grab stats for MHXA
 Stats |
 --- 
