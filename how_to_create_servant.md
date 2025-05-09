@@ -422,7 +422,7 @@ var skills={
 	"Type":"Buff Granting",
 	"Rank":"EX",
 	"Cooldown":7,
-	"Description":"Бесконечная Каштановая Паста: ЕХ - Восполняет своё здоровье по 7 очков, после чего восполняет своё здоровье на протяжении трёх ходов по 4 очка, а также увеличивает силу на 3 очка на три удара и на три хода. . (Cooldown - 7)",
+	"Description":"∞ Chestnut Paste: EX - Restores own health by 7 points, then restores own health by 4 points over three turns, and also increases Strength by 3 points for three attacks and for three turns. (Cooldown - 7)",
 	
 	"Effect":[
 		{"Buffs":[
@@ -455,7 +455,7 @@ var skills={
 	"Type":"Buff Granting",
 	"Rank":"C+",
 	"Cooldown":9,
-	"Description":"Клинок Мгновенно Вылезший из Тьмы: С+ - Увеличивает свою ловкость (Выпадаемый результат при уклонении будет выше на один) на три хода, а также увеличивает шанс критических атак (1 и 6 на втором кубике считаются критической атакой) на три хода. (Куллдаун - 9)",
+	"Description":"Instantaneous Shadowless Blade: C+ - Increases own Agility (Rolled result during dodge will be higher by one) for three turns, and also increases the chance of critical attacks (1 and 6 on the second die are considered a critical attack) for three turns. (Cooldown - 9)",
 	
 	"Effect":[
 		{"Buffs":[
@@ -477,7 +477,7 @@ var skills={
 	"Type":"Buff Granting",
 	"Rank":"C",
 	"Cooldown":7,
-	"Description":"Невидимая Рука Правителя: С - Увеличивает себе и своим союзникам силу на 2 очка на три хода, а также увеличивает им шанс критических атак (1 и 6 на втором кубике считается критической атакой) на три хода. (Куллдаун - 7)",
+	"Description":"Sovereign's Invisible Hand: C - Increases Strength for self and allies by 2 points for three turns, and also increases their chance of critical attacks (1 and 6 on the second die are considered a critical attack) for three turns. (Cooldown - 7)",
 	
 	"Effect":[
 		{"Buffs":[
@@ -495,7 +495,7 @@ var skills={
 	"Type":"Buff Granting",
 	"Rank":"C",
 	"Cooldown":15,
-	"Description":"Увеличивает силу вдвое, но теряется возможность использовать больше одного навыка. (Нельзя активировать во время активных навыков) (Куллдаун - 15)",
+	"Description":"Doubles Strength, but loses the ability to use more than one skill. (Cannot be activated during active skills) (Cooldown - 15)",
 	"Effect":[
 	{"Buffs":[
 		{"Name":"Madness Enhancement",
@@ -510,8 +510,8 @@ var skills={
 var phantasms={
 	"Cross Calibur":{
 		"Rank":"EX",
-		"Description":"""Кросс-Калибур: Наносит 7 урона одному противнику в радиусе трёх клеток. Если противник Сэйбер, то наносимый урон увеличивается на 3 очка. Если Противник имеет Добропорядочное Мировоззрение, то наносимый урон увеличивается на 3.
-Оверчардж: Наносит 14 урона одному противнику в радиусе трёх клеток. Если противник Сэйбер, то наносимый урон увеличивается на 3 очка. Если Противник имеет Добропорядочное Мировоззрение, то наносимый урон увеличивается на 3. 
+		"Description":"""Cross-Calibur: Deals 7 damage to one opponent within a radius of three cells. If the opponent is a Saber, the damage dealt is increased by 3 points. If the opponent has a Good Alignment, the damage dealt is increased by 3.
+Overcharge: Deals 14 damage to one opponent within a radius of three cells. If the opponent is a Saber, the damage dealt is increased by 3 points. If the opponent has a Good Alignment, the damage dealt is increased by 3. 
 	""",
 		"Overcharges":
 			{"Default":
