@@ -9,16 +9,6 @@ First we gona make text bio with stats and skills
 # Stats
 
 Let's go to wiki and grab stats for MHXA
-<<<<<<< HEAD
-Stats |
---- 
-Strength: A|
-Endurance: B|
-Agility: B|
-Mana: A+|
-Luck: C|
-NP: A++|
-=======
 Stats | Rank|
 --- |---|
 Strength| A|
@@ -27,7 +17,6 @@ Agility| B|
 Mana| A+|
 Luck| C|
 NP| A++|
->>>>>>> 22b01ae2acbff43a719e69e5eeec6acf9bdd8d7e
 
 So we need to correlate the Rank of the stat with the value in the table and write it to a certain variable.
 
@@ -125,6 +114,7 @@ var passive_skills=[
 ```
 Just copy this right before `var skills=` line.
 
+### Trigger
 It's a compound skill including `Trigger` expression. We what it to work every 2 turn, so turn must be Dividable by 2, so trigger is `"Turns Dividable By Power"` and we MUST add `"Power"` value for it to work. Next we need to specify WHAT should happen when trigger activates. We adding `"Effect On Trigger"` where we write buff used when trigger activates.
 
 Buff `"Altereactor"` is not default buff incuded in `Globals.buffs_types` so we **HAVE TO** include `"Types":["Buff Positive Effect"]`
