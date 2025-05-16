@@ -31,16 +31,16 @@
 | ![Debuffimmune icon](buffs_icons/Debuffimmune.webp) Debuffimmune | Undebugged       | [Notes](#debuffimmune)                         |
 | ![Debuffregen icon](buffs_icons/Debuffregen.webp) Debuffregen | Done       | [Notes](#debuffregen)                          |
 | ![Defensedown icon](buffs_icons/Defensedown.webp) Defensedown | Done       | [Notes](#defensedown)                          |
-| ![Defenseup icon](buffs_icons/Defenseup.webp) Defenseup | TBA       | [Notes](#defenseup)                            |
-| ![DelayedBuff icon](buffs_icons/DelayedBuff.webp) DelayedBuff | TBA       | [Notes](#delayedbuff)                          |
-| ![DelayedDebuff icon](buffs_icons/DelayedDebuff.webp) DelayedDebuff | TBA       | [Notes](#delayeddebuff)                        |
+| ![Defenseup icon](buffs_icons/Defenseup.webp) Defenseup | Done       | [Notes](#defenseup)                            |
+| ![DelayedBuff icon](buffs_icons/DelayedBuff.webp) DelayedBuff | Undebugged       | [Notes](#delayedbuff)                          |
+| ![DelayedDebuff icon](buffs_icons/DelayedDebuff.webp) DelayedDebuff | Undebugged       | [Notes](#delayeddebuff)                        |
 | ![Disablesunlightfield icon](buffs_icons/Disablesunlightfield.webp) Disablesunlightfield | TBA       | [Notes](#disablesunlightfield)                 |
-| ![Dragontrait icon](buffs_icons/Dragontrait.webp) Dragontrait | TBA       | [Notes](#dragontrait)                          |
-| ![Eternalsleep icon](buffs_icons/Eternalsleep.webp) Eternalsleep | TBA       | [Notes](#eternalsleep)                         |
-| ![Facelessmoon icon](buffs_icons/Facelessmoon.webp) Facelessmoon | TBA       | [Notes](#facelessmoon)                         |
-| ![GainStars icon](buffs_icons/GainStars.webp) GainStars | TBA       | [Notes](#gainstars)                            |
-| ![Gutsbuff icon](buffs_icons/Gutsbuff.webp) Gutsbuff | TBA       | [Notes](#gutsbuff)                             |
-| ![Gutsstatus icon](buffs_icons/Gutsstatus.webp) Gutsstatus | TBA       | [Notes](#gutsstatus)                           |
+| ![Dragontrait icon](buffs_icons/Dragontrait.webp) Dragontrait | Done       | [Notes](#dragontrait)                          |
+| ![Eternalsleep icon](buffs_icons/Eternalsleep.webp) Eternalsleep | Low       | [Notes](#eternalsleep)                         |
+| ![Facelessmoon icon](buffs_icons/Facelessmoon.webp) Facelessmoon | Done       | [Notes](#facelessmoon)                         |
+| ![GainStars icon](buffs_icons/GainStars.webp) GainStars | None       | [Notes](#gainstars)                            |
+| ![Gutsbuff icon](buffs_icons/Gutsbuff.webp) Gutsbuff | Undebugged       | [Notes](#gutsbuff)                             |
+| ![Gutsstatus icon](buffs_icons/Gutsstatus.webp) Gutsstatus | Undebugged       | [Notes](#gutsstatus)                           |
 | ![HealEffect icon](buffs_icons/HealEffect.webp) HealEffect | TBA       | [Notes](#healeffect)                           |
 | ![Healdown icon](buffs_icons/Healdown.webp) Healdown | TBA       | [Notes](#healdown)                             |
 | ![Healpowup icon](buffs_icons/Healpowup.webp) Healpowup | TBA       | [Notes](#healpowup)                            |
@@ -224,7 +224,7 @@
 <a id="burn"></a>
 ### Burn
 
-**Notes:** Burn, curse and posion all acts the same. You can change `"Trigger"` to `"Start Turn"` to damage at the start of the turn. Player takes `"Power"` value of damage
+**Notes:** Burn, curse and poison all acts the same. You can change `"Trigger"` to `"Start Turn"` to damage at the start of the turn. Player takes `"Power"` value of damage
 ```json
 {
 	"Name":"Burn",
@@ -477,48 +477,78 @@
 <a id="defensedown"></a>
 ### Defensedown
 
-**Notes:**
+**Notes:**Decrese defence by 3 points and 2 times accordingly
 ```json
 {
-	"Name":"Defensedown",
+	"Name":"Def Down",
 	"Duration":3,
 	"Power":3
+}
+```
+```json
+{
+	"Name":"Def Down X",
+	"Duration":3,
+	"Power":2
 }
 ```
 
 <a id="defenseup"></a>
 ### Defenseup
 
-**Notes:**
+**Notes:**Increase defence by 3 points and 2 times accordingly
 ```json
 {
-	"Name":"Defenseup",
+	"Name":"Def Up",
 	"Duration":3,
 	"Power":3
+}
+```
+```json
+{
+	"Name":"Def Up X",
+	"Duration":3,
+	"Power":2
 }
 ```
 
 <a id="delayedbuff"></a>
 ### DelayedBuff
 
-**Notes:**
+**Notes:** Condition checked at the **start** of every turn. Casts `"Effect On Trigger"` buff to self after `"Effect After Turns"`. If `"Effect After Turns"` is not specifyed then it is casted right at the start of the turn.
 ```json
 {
-	"Name":"DelayedBuff",
-	"Duration":3,
-	"Power":3
+	"Name":"Defence down after 3 turns",
+	"Types":["Buff Positive Effect","Buff Increase Defence", "Buff Defence Up"],
+	"Trigger":"Delayed Effect",
+	"Effect After Turns":3,
+	"Effect On Trigger":[
+		{
+			"Name":"Def Down X",
+			"Duration":3,
+			"Power":3
+		}
+	]
 }
 ```
 
 <a id="delayeddebuff"></a>
 ### DelayedDebuff
 
-**Notes:**
+**Notes:** Condition checked at the **start** of every turn. Casts `"Effect On Trigger"` buff to self after `"Effect After Turns"`. If `"Effect After Turns"` is not specifyed then it is casted right at the start of the turn.
 ```json
 {
-	"Name":"DelayedDebuff",
-	"Duration":3,
-	"Power":3
+	"Name":"Defence down after 3 turns",
+	"Types":["Buff Negative Effect","Buff Decrease Defence", "Buff Defence Down"],
+	"Trigger":"Delayed Effect",
+	"Effect After Turns":3,
+	"Effect On Trigger":[
+		{
+			"Name":"Def Down X",
+			"Duration":3,
+			"Power":3
+		}
+	]
 }
 ```
 
@@ -537,12 +567,12 @@
 <a id="dragontrait"></a>
 ### Dragontrait
 
-**Notes:**
+**Notes:**Must include `"Trait"` field with String value, you can write any trait not just FGO one. Can add only one trait at time (just like in FGO)
 ```json
 {
-	"Name":"Dragontrait",
+	"Name":"Trait Set",
 	"Duration":3,
-	"Power":3
+	"Trait":"Loved One"
 }
 ```
 
@@ -561,12 +591,11 @@
 <a id="facelessmoon"></a>
 ### Facelessmoon
 
-**Notes:**
+**Notes:** Locks last dice rolls for 3 turns
 ```json
-{
-	"Name":"Facelessmoon",
+{"Name":"Faceless Moon",
 	"Duration":3,
-	"Power":3
+	"Power":2
 }
 ```
 
@@ -585,12 +614,12 @@
 <a id="gutsbuff"></a>
 ### Gutsbuff
 
-**Notes:**
+**Notes:** Can include `"HP To Recover"` field. If not present then revives with 1 HP
 ```json
 {
-	"Name":"Gutsbuff",
+	"Name":"Guts",
 	"Duration":3,
-	"Power":3
+	"HP To Recover":3
 }
 ```
 
@@ -609,12 +638,12 @@
 <a id="healeffect"></a>
 ### HealEffect
 
-**Notes:**
+**Notes:** Recover player HP by `"Power"` value
 ```json
 {
-	"Name":"HealEffect",
+	"Name":"Heal",
 	"Duration":3,
-	"Power":3
+	"Power":8
 }
 ```
 
@@ -633,10 +662,10 @@
 <a id="healpowup"></a>
 ### Healpowup
 
-**Notes:**
+**Notes:** 
 ```json
 {
-	"Name":"Healpowup",
+	"Name":"healpowup",
 	"Duration":3,
 	"Power":3
 }
@@ -645,12 +674,20 @@
 <a id="healup"></a>
 ### Healup
 
-**Notes:**
+**Notes:** Increase heal **recieved** by 2 points and by 2 times accordingly.
 ```json
 {
-	"Name":"Healup",
-	"Duration":3,
-	"Power":3
+	"Name":"HP Recovery Up X",
+	"Duration":6,
+	"Power":2
+}
+```
+
+```json
+{
+	"Name":"HP Recovery Up X",
+	"Duration":6,
+	"Power":2
 }
 ```
 
@@ -669,12 +706,12 @@
 <a id="hpdraineffect"></a>
 ### HpDrainEffect
 
-**Notes:**
+**Notes:** Deals `"Power"` value of damage without killing 
 ```json
 {
-	"Name":"HpDrainEffect",
-	"Duration":3,
-	"Power":3
+	"Name":"HP Drain",
+	"Duration":5,
+	"Power":2
 }
 ```
 
@@ -1029,12 +1066,13 @@
 <a id="poison"></a>
 ### Poison
 
-**Notes:**
+**Notes:** Burn, curse and poison all acts the same. You can change `"Trigger"` to `"Start Turn"` to damage at the start of the turn. Player takes `"Power"` value of damage
 ```json
 {
-	"Name":"Poison",
-	"Duration":3,
-	"Power":3
+	"Name":"Burn",
+	"Duration":5,
+	"Power":2,
+	"Trigger":"End Turn"
 }
 ```
 
