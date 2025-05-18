@@ -1,6 +1,15 @@
-## Содержание
+## Table of Contents
 
-| Название с Иконкой                                  | Priority | Место в документе                                  |
+Priority meaning:
+| name | definition|
+|---|---|
+Low | Could be implemented, but too few occurrences.
+None | I have no idea how to impelement it
+Undebugged | I've coded it, but haven't tested it yet.
+Done | Done and works
+TBA | To be added in future, difference from Low is that it require more time to impelement
+
+| Name                                  | Priority | Link                                  |
 |-----------------------------------------------------|-----------|----------------------------------------------------|
 | ![Absorbcurse icon](buffs_icons/Absorbcurse.webp) Absorbcurse | Low       | [Notes](#absorbcurse)                          |
 | ![Artsupstatus icon](buffs_icons/Artsupstatus.webp) Artsupstatus | None       | [Notes](#artsupstatus)                         |
@@ -41,73 +50,73 @@
 | ![GainStars icon](buffs_icons/GainStars.webp) GainStars | None       | [Notes](#gainstars)                            |
 | ![Gutsbuff icon](buffs_icons/Gutsbuff.webp) Gutsbuff | Undebugged       | [Notes](#gutsbuff)                             |
 | ![Gutsstatus icon](buffs_icons/Gutsstatus.webp) Gutsstatus | Undebugged       | [Notes](#gutsstatus)                           |
-| ![HealEffect icon](buffs_icons/HealEffect.webp) HealEffect | TBA       | [Notes](#healeffect)                           |
-| ![Healdown icon](buffs_icons/Healdown.webp) Healdown | TBA       | [Notes](#healdown)                             |
-| ![Healpowup icon](buffs_icons/Healpowup.webp) Healpowup | TBA       | [Notes](#healpowup)                            |
-| ![Healup icon](buffs_icons/Healup.webp) Healup         | TBA       | [Notes](#healup)                               |
-| ![Hitcountup icon](buffs_icons/Hitcountup.webp) Hitcountup | TBA       | [Notes](#hitcountup)                           |
-| ![HpDrainEffect icon](buffs_icons/HpDrainEffect.webp) HpDrainEffect | TBA       | [Notes](#hpdraineffect)                        |
-| ![Hpregen icon](buffs_icons/Hpregen.webp) Hpregen       | TBA       | [Notes](#hpregen)                              |
-| ![Ignoredefense icon](buffs_icons/Ignoredefense.webp) Ignoredefense | TBA       | [Notes](#ignoredefense)                        |
+| ![HealEffect icon](buffs_icons/HealEffect.webp) HealEffect | Done       | [Notes](#healeffect)                           |
+| ![Healdown icon](buffs_icons/Healdown.webp) Healdown | Low       | [Notes](#healdown)                             |
+| ![Healpowup icon](buffs_icons/Healpowup.webp) Healpowup | Low       | [Notes](#healpowup)                            |
+| ![Healup icon](buffs_icons/Healup.webp) Healup         | Done       | [Notes](#healup)                               |
+| ![Hitcountup icon](buffs_icons/Hitcountup.webp) Hitcountup | Low       | [Notes](#hitcountup)                           |
+| ![HpDrainEffect icon](buffs_icons/HpDrainEffect.webp) HpDrainEffect | Undebugged       | [Notes](#hpdraineffect)                        |
+| ![Hpregen icon](buffs_icons/Hpregen.webp) Hpregen       | Done       | [Notes](#hpregen)                              |
+| ![Ignoredefense icon](buffs_icons/Ignoredefense.webp) Ignoredefense | Done       | [Notes](#ignoredefense)                        |
 | ![Instakillimmunity icon](buffs_icons/Instakillimmunity.webp) Instakillimmunity | TBA       | [Notes](#instakillimmunity)                    |
 | ![Instapowerdown icon](buffs_icons/Instapowerdown.webp) Instapowerdown | TBA       | [Notes](#instapowerdown)                       |
-| ![Instapowerup icon](buffs_icons/Instapowerup.webp) Instapowerup | TBA       | [Notes](#instapowerup)                         |
-| ![Instaresistdown icon](buffs_icons/Instaresistdown.webp) Instaresistdown | TBA       | [Notes](#instaresistdown)                      |
-| ![Instaresistup icon](buffs_icons/Instaresistup.webp) Instaresistup | TBA       | [Notes](#instaresistup)                        |
-| ![Invincible icon](buffs_icons/Invincible.webp) Invincible | TBA       | [Notes](#invincible)                           |
-| ![Invinciblepierce icon](buffs_icons/Invinciblepierce.webp) Invinciblepierce | TBA       | [Notes](#invinciblepierce)                     |
-| ![Livingflame icon](buffs_icons/Livingflame.webp) Livingflame | TBA       | [Notes](#livingflame)                          |
-| ![Markofsin icon](buffs_icons/Markofsin.webp) Markofsin | TBA       | [Notes](#markofsin)                            |
-| ![Masterskillvalueup icon](buffs_icons/Masterskillvalueup.webp) Masterskillvalueup | TBA       | [Notes](#masterskillvalueup)                   |
-| ![Maxhpup icon](buffs_icons/Maxhpup.webp) Maxhpup | TBA       | [Notes](#maxhpup)                              |
-| ![NPGainUpDmg icon](buffs_icons/NPGainUpDmg.webp) NPGainUpDmg | TBA       | [Notes](#npgainupdmg)                          |
-| ![NPOvercharge icon](buffs_icons/NPOvercharge.webp) NPOvercharge | TBA       | [Notes](#npovercharge)                         |
-| ![NpCharge icon](buffs_icons/NpCharge.webp) NpCharge | TBA       | [Notes](#npcharge)                             |
-| ![NpChargeDrain icon](buffs_icons/NpChargeDrain.webp) NpChargeDrain | TBA       | [Notes](#npchargedrain)                        |
-| ![NpMultiplyUpEffect icon](buffs_icons/NpMultiplyUpEffect.webp) NpMultiplyUpEffect | TBA       | [Notes](#npmultiplyupeffect)                   |
+| ![Instapowerup icon](buffs_icons/Instapowerup.webp) Instapowerup | Low       | [Notes](#instapowerup)                         |
+| ![Instaresistdown icon](buffs_icons/Instaresistdown.webp) Instaresistdown | Low       | [Notes](#instaresistdown)                      |
+| ![Instaresistup icon](buffs_icons/Instaresistup.webp) Instaresistup | Low       | [Notes](#instaresistup)                        |
+| ![Invincible icon](buffs_icons/Invincible.webp) Invincible | Done       | [Notes](#invincible)                           |
+| ![Invinciblepierce icon](buffs_icons/Invinciblepierce.webp) Invinciblepierce | Done       | [Notes](#invinciblepierce)                     |
+| ![Livingflame icon](buffs_icons/Livingflame.webp) Livingflame | Done       | [Notes](#livingflame)                          |
+| ![Markofsin icon](buffs_icons/Markofsin.webp) Markofsin | Low       | [Notes](#markofsin)                            |
+| ![Masterskillvalueup icon](buffs_icons/Masterskillvalueup.webp) Masterskillvalueup | Low       | [Notes](#masterskillvalueup)                   |
+| ![Maxhpup icon](buffs_icons/Maxhpup.webp) Maxhpup | Undebugged       | [Notes](#maxhpup)                              |
+| ![NPGainUpDmg icon](buffs_icons/NPGainUpDmg.webp) NPGainUpDmg | Undebugged       | [Notes](#npgainupdmg)                          |
+| ![NPOvercharge icon](buffs_icons/NPOvercharge.webp) NPOvercharge | Undebugged       | [Notes](#npovercharge)                         |
+| ![NpCharge icon](buffs_icons/NpCharge.webp) NpCharge | Done       | [Notes](#npcharge)                             |
+| ![NpChargeDrain icon](buffs_icons/NpChargeDrain.webp) NpChargeDrain | Undebugged       | [Notes](#npchargedrain)                        |
+| ![NpMultiplyUpEffect icon](buffs_icons/NpMultiplyUpEffect.webp) NpMultiplyUpEffect | Undebugged       | [Notes](#npmultiplyupeffect)                   |
 | ![Npcardtypechange icon](buffs_icons/Npcardtypechange.webp) Npcardtypechange | TBA       | [Notes](#npcardtypechange)                     |
-| ![Npchargeup icon](buffs_icons/Npchargeup.webp) Npchargeup | TBA       | [Notes](#npchargeup)                           |
-| ![Npdamageresup icon](buffs_icons/Npdamageresup.webp) Npdamageresup | TBA       | [Notes](#npdamageresup)                        |
+| ![Npchargeup icon](buffs_icons/Npchargeup.webp) Npchargeup | Done       | [Notes](#npchargeup)                           |
+| ![Npdamageresup icon](buffs_icons/Npdamageresup.webp) Npdamageresup | Low       | [Notes](#npdamageresup)                        |
 | ![Npdamagetypechange icon](buffs_icons/Npdamagetypechange.webp) Npdamagetypechange | TBA       | [Notes](#npdamagetypechange)                   |
-| ![Npdmgupboost icon](buffs_icons/Npdamageupboost.webp) Npdamageupboost | TBA       | [Notes](#npdmgupboost)                         |
-| ![Npgainturn icon](buffs_icons/Npgainturn.webp) Npgainturn | TBA       | [Notes](#npgainturn)                           |
-| ![Nplossturn icon](buffs_icons/Nplossturn.webp) Nplossturn | TBA       | [Notes](#nplossturn)                         |
-| ![Nppowerdown icon](buffs_icons/Nppowerdown.webp) Nppowerdown | TBA       | [Notes](#nppowerdown)                          |
-| ![Nppowerup icon](buffs_icons/Nppowerup.webp) Nppowerup | TBA       | [Notes](#nppowerup)                            |
-| ![Npseal icon](buffs_icons/Npseal.webp) Npseal         | TBA       | [Notes](#npseal)                               |
+| ![Npdmgupboost icon](buffs_icons/Npdamageupboost.webp) Npdamageupboost | Low       | [Notes](#npdmgupboost)                         |
+| ![Npgainturn icon](buffs_icons/Npgainturn.webp) Npgainturn | Undebugged       | [Notes](#npgainturn)                           |
+| ![Nplossturn icon](buffs_icons/Nplossturn.webp) Nplossturn | Undebugged       | [Notes](#nplossturn)                         |
+| ![Nppowerdown icon](buffs_icons/Nppowerdown.webp) Nppowerdown | Done       | [Notes](#nppowerdown)                          |
+| ![Nppowerup icon](buffs_icons/Nppowerup.webp) Nppowerup | Done       | [Notes](#nppowerup)                            |
+| ![Npseal icon](buffs_icons/Npseal.webp) Npseal         | Undebugged       | [Notes](#npseal)                               |
 | ![Orderchangeeffect icon](buffs_icons/Orderchangeeffect.webp) Orderchangeeffect | TBA       | [Notes](#orderchangeeffect)                    |
-| ![Poison icon](buffs_icons/Poison.webp) Poison         | TBA       | [Notes](#poison)                               |
-| ![Poisonup icon](buffs_icons/Poisonup.webp) Poisonup | TBA       | [Notes](#poisonup)                             |
+| ![Poison icon](buffs_icons/Poison.webp) Poison         | Done       | [Notes](#poison)                               |
+| ![Poisonup icon](buffs_icons/Poisonup.webp) Poisonup | Low       | [Notes](#poisonup)                             |
 | ![Powerup icon](buffs_icons/Powerup.webp) Powerup       | TBA       | [Notes](#powerup)                              |
-| ![Quickupstatus icon](buffs_icons/Quickupstatus.webp) Quickupstatus | TBA       | [Notes](#quickupstatus)                        |
-| ![Removalresistup icon](buffs_icons/Removalresistup.webp) Removalresistup | TBA       | [Notes](#removalresistup)                      |
-| ![Removedebuff icon](buffs_icons/Removedebuff.webp) Removedebuff | TBA       | [Notes](#removedebuff)                         |
+| ![Quickupstatus icon](buffs_icons/Quickupstatus.webp) Quickupstatus | Done       | [Notes](#quickupstatus)                        |
+| ![Removalresistup icon](buffs_icons/Removalresistup.webp) Removalresistup | Undebugged       | [Notes](#removalresistup)                      |
+| ![Removedebuff icon](buffs_icons/Removedebuff.webp) Removedebuff | Undebugged       | [Notes](#removedebuff)                         |
 | ![Resistancedown icon](buffs_icons/Resistancedown.webp) Resistancedown | TBA       | [Notes](#resistancedown)                       |
 | ![Resistanceup icon](buffs_icons/Resistanceup.webp) Resistanceup | TBA       | [Notes](#resistanceup)                         |
-| ![Skillcooldown icon](buffs_icons/Skillcooldown.webp) Skillcooldown | TBA       | [Notes](#skillcooldown)                        |
+| ![Skillcooldown icon](buffs_icons/Skillcooldown.webp) Skillcooldown | Done       | [Notes](#skillcooldown)                        |
 | ![Skillrankup icon](buffs_icons/Skillrankup.webp) Skillrankup | TBA       | [Notes](#skillrankup)                          |
-| ![Skillseal icon](buffs_icons/Skillseal.webp) Skillseal | TBA       | [Notes](#skillseal)                            |
+| ![Skillseal icon](buffs_icons/Skillseal.webp) Skillseal | Done       | [Notes](#skillseal)                            |
 | ![Sleep icon](buffs_icons/Sleep.webp) Sleep           | TBA       | [Notes](#sleep)                                |
 | ![Specialinvincible icon](buffs_icons/Specialinvincible.webp) Specialinvincible | TBA       | [Notes](#specialinvincible)                    |
-| ![Starabsoprtdown icon](buffs_icons/Starabsoprtdown.webp) Starabsoprtdown | TBA       | [Notes](#starabsoprtdown)                      |
-| ![Stargaindown icon](buffs_icons/Stargaindown.webp) Stargaindown | TBA       | [Notes](#stargaindown)                         |
-| ![Stargainturn icon](buffs_icons/Stargainturn.webp) Stargainturn | TBA       | [Notes](#stargainturn)                         |
-| ![Stargainup icon](buffs_icons/Stargainup.webp) Stargainup | TBA       | [Notes](#stargainup)                           |
-| ![Statusdown icon](buffs_icons/Statusdown.webp) Statusdown | TBA       | [Notes](#statusdown)                           |
-| ![Statusup icon](buffs_icons/Statusup.webp) Statusup | TBA       | [Notes](#statusup)                             |
-| ![Stunstatus icon](buffs_icons/Stunstatus.webp) Stunstatus | TBA       | [Notes](#stunstatus)                           |
-| ![Surehit icon](buffs_icons/Surehit.webp) Surehit       | TBA       | [Notes](#surehit)                              |
+| ![Starabsoprtdown icon](buffs_icons/Starabsoprtdown.webp) Starabsoprtdown | None       | [Notes](#starabsoprtdown)                      |
+| ![Stargaindown icon](buffs_icons/Stargaindown.webp) Stargaindown | None       | [Notes](#stargaindown)                         |
+| ![Stargainturn icon](buffs_icons/Stargainturn.webp) Stargainturn | None       | [Notes](#stargainturn)                         |
+| ![Stargainup icon](buffs_icons/Stargainup.webp) Stargainup | None       | [Notes](#stargainup)                           |
+| ![Statusdown icon](buffs_icons/Statusdown.webp) Statusdown | None       | [Notes](#statusdown)                           |
+| ![Statusup icon](buffs_icons/Statusup.webp) Statusup | None       | [Notes](#statusup)                             |
+| ![Stunstatus icon](buffs_icons/Stunstatus.webp) Stunstatus | Done       | [Notes](#stunstatus)                           |
+| ![Surehit icon](buffs_icons/Surehit.webp) Surehit       | Done       | [Notes](#surehit)                              |
 | ![Tauntup icon](buffs_icons/Tauntup.webp) Tauntup       | TBA       | [Notes](#tauntup)                              |
-| ![Underworldprotecc icon](buffs_icons/Underworldprotecc.webp) Underworldprotecc | TBA       | [Notes](#underworldprotecc)                    |
+| ![Underworldprotecc icon](buffs_icons/Underworldprotecc.webp) Underworldprotecc | Low       | [Notes](#underworldprotecc)                    |
 
 ---
 
-## Подробное описание
+## Detailed description and Examples
 
 <a id="absorbcurse"></a>
 ### Absorbcurse
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Absorbcurse",
@@ -119,7 +128,7 @@
 <a id="artsupstatus"></a>
 ### Artsupstatus
 
-**Notes:**
+**Noted:**
 ```json
 {
 	"Name":"ATK Up",
@@ -131,7 +140,7 @@
 <a id="attackdown"></a>
 ### Attackdown
 
-**Notes:**
+**Noted:** 
 ```json
 {
 	"Name":"ATK Down",
@@ -143,7 +152,7 @@
 <a id="attackup"></a>
 ### Attackup
 
-**Notes:**
+**Noted:** 
 ```json
 {
 	"Name":"ATK Up",
@@ -152,10 +161,18 @@
 }
 ```
 
+```json
+{
+	"Name":"ATK Up X",
+	"Duration":3,
+	"Power":2
+}
+```
+
 <a id="avoid"></a>
 ### Avoid
 
-**Notes:**
+**Noted:**
 ```json
 {
 	"Name":"Evade",
@@ -170,7 +187,7 @@
 **Notes:** *Can* Include `"Uses"` field which indicates how many buffs it can block
 ```json
 {
-	"Name":"Buff Block",
+	"Name":"Nullify Buff",
 	"Duration":3,
 	"Uses":2
 }
@@ -179,11 +196,11 @@
 <a id="buffremoval"></a>
 ### BuffRemoval
 
-**Notes:** Must include `"Types"` field that represents array of buffs types to be removed. Optional fields: 1. `"Amount"` - how many to remove, if not included that deletes all accurence of `"Types"`. 2. `"Order"` order where to start deleting if `"Amount"` is present. Can be either `"Oldest"` or `"Newest"` by default deletes from `"Newest"`.
+**Notes:** Instant. Must include `"Types"` field that represents array of buffs types to be removed. Optional fields: 1. `"Amount"` - how many to remove, if not included that deletes all accurence of `"Types"`. 2. `"Order"` order where to start deleting if `"Amount"` is present. Can be either `"Oldest"` or `"Newest"` by default deletes from `"Newest"`.
 ```json
 {
-	"Name":"BuffRemoval",
-	"Types":["Buff Positive Effect"],
+	"Name":"Buff Removal",
+	"Types To Remove":["Buff Positive Effect"],
 	"Amount":3,
 	"Order":"Oldest"
 }
@@ -192,7 +209,7 @@
 <a id="buffatk"></a>
 ### Buffatk
 
-**Notes:**
+**Noted:**
 ```json
 {
 	"Name":"ATK Up",
@@ -207,8 +224,7 @@
 **Notes:** Short introduction to Triggers in another guide [Short introduction to Triggers in how_to_create_servant guide](how_to_create_servant.md#trigger).
 ```json
 {
-	"Name":"Heal Each Turn",
-	"Types":["Buff Positive Effect"],
+	"Name":"Restore HP Each Turn",
 	"Duration":3,
 	"Trigger": "End Turn",
 	"Effect On Trigger":
@@ -237,7 +253,7 @@
 <a id="burningfield"></a>
 ### Burningfield
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Burningfield",
@@ -249,7 +265,7 @@
 <a id="burnup"></a>
 ### Burnup
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Burnup",
@@ -261,7 +277,7 @@
 <a id="busterupstatus"></a>
 ### Busterupstatus
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Busterupstatus",
@@ -273,7 +289,7 @@
 <a id="cardtypechange"></a>
 ### Cardtypechange
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Cardtypechange",
@@ -297,7 +313,7 @@
 <a id="charmstatus"></a>
 ### Charmstatus
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Charmstatus",
@@ -321,7 +337,7 @@
 <a id="critchanceresup"></a>
 ### Critchanceresup
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Critchanceresup",
@@ -333,7 +349,7 @@
 <a id="critchndown"></a>
 ### Critchndown
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Critchndown",
@@ -345,7 +361,7 @@
 <a id="critdmgresdown"></a>
 ### Critdmgresdown
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Critdmgresdown",
@@ -377,7 +393,7 @@
 <a id="curse"></a>
 ### Curse
 
-**Notes:**Burn, curse and posion all acts the same. You can change `"Trigger"` to `"Start Turn"` to damage at the start of the turn. Player takes `"Power"` value of damage
+**Notes:** Burn, curse and posion all acts the same. You can change `"Trigger"` to `"Start Turn"` to damage at the start of the turn. Player takes `"Power"` value of damage
 ```json
 {"Name":"Curse",
 	"Duration":5,
@@ -389,7 +405,7 @@
 <a id="cursedmgup"></a>
 ### CurseDmgUp
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"CurseDmgUp",
@@ -401,7 +417,7 @@
 <a id="deathbufficon"></a>
 ### DeathBuffIcon
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"DeathBuffIcon",
@@ -413,7 +429,7 @@
 <a id="deathevasion"></a>
 ### DeathEvasion
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"DeathEvasion",
@@ -425,11 +441,11 @@
 <a id="debuffatk"></a>
 ### Debuffatk
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {"Name":"Def Down on Attack",
 	"Trigger": "Success Attack",
-	"Types":["Buff Negative Effect","Buff Decrease Defence", "Buff Defence Down"],
+	"Types":["Buff Negative Effect", "Buff Defence Down"],
 	"Total Trigger Uses":3,
 	"Effect On Trigger":
 		{"Buffs":[
@@ -449,7 +465,7 @@
 **Notes:** *Can* Include optional `"Uses"` field which indicates how many buffs it can block
 ```json
 {
-	"Name":"Debuffimmune",
+	"Name":"Nullify Debuff",
 	"Duration":3,
 	"Uses":3
 }
@@ -458,7 +474,7 @@
 <a id="debuffregen"></a>
 ### Debuffregen
 
-**Notes:**
+**Noted:**
 ```json
 {"Name":"Def Down At Start Of The Turn",
 	"Trigger": "Turn Started",
@@ -477,7 +493,7 @@
 <a id="defensedown"></a>
 ### Defensedown
 
-**Notes:**Decrese defence by 3 points and 2 times accordingly
+**Notes:** Decrese defence by 3 points and 2 times accordingly
 ```json
 {
 	"Name":"Def Down",
@@ -496,7 +512,7 @@
 <a id="defenseup"></a>
 ### Defenseup
 
-**Notes:**Increase defence by 3 points and 2 times accordingly
+**Notes:** Increase defence by 3 points and 2 times accordingly
 ```json
 {
 	"Name":"Def Up",
@@ -518,13 +534,13 @@
 **Notes:** Condition checked at the **start** of every turn. Casts `"Effect On Trigger"` buff to self after `"Effect After Turns"`. If `"Effect After Turns"` is not specifyed then it is casted right at the start of the turn.
 ```json
 {
-	"Name":"Defence down after 3 turns",
-	"Types":["Buff Positive Effect","Buff Increase Defence", "Buff Defence Up"],
+	"Name":"Defence Up after 3 turns",
+	"Types":["Buff Positive Effect"],
 	"Trigger":"Delayed Effect",
 	"Effect After Turns":3,
 	"Effect On Trigger":[
 		{
-			"Name":"Def Down X",
+			"Name":"Def Up X",
 			"Duration":3,
 			"Power":3
 		}
@@ -539,7 +555,7 @@
 ```json
 {
 	"Name":"Defence down after 3 turns",
-	"Types":["Buff Negative Effect","Buff Decrease Defence", "Buff Defence Down"],
+	"Types":["Buff Negative Effect"],
 	"Trigger":"Delayed Effect",
 	"Effect After Turns":3,
 	"Effect On Trigger":[
@@ -555,7 +571,7 @@
 <a id="disablesunlightfield"></a>
 ### Disablesunlightfield
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Disablesunlightfield",
@@ -567,7 +583,7 @@
 <a id="dragontrait"></a>
 ### Dragontrait
 
-**Notes:**Must include `"Trait"` field with String value, you can write any trait not just FGO one. Can add only one trait at time (just like in FGO)
+**Notes:** Must include `"Trait"` field with String value, you can write any trait not just FGO one. Can add only one trait at time (just like in FGO)
 ```json
 {
 	"Name":"Trait Set",
@@ -579,7 +595,7 @@
 <a id="eternalsleep"></a>
 ### Eternalsleep
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Eternalsleep",
@@ -591,7 +607,7 @@
 <a id="facelessmoon"></a>
 ### Facelessmoon
 
-**Notes:** Locks last dice rolls for 3 turns
+**Notes:** Locks last dice rolls
 ```json
 {"Name":"Faceless Moon",
 	"Duration":3,
@@ -602,7 +618,7 @@
 <a id="gainstars"></a>
 ### GainStars
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"GainStars",
@@ -626,7 +642,7 @@
 <a id="gutsstatus"></a>
 ### Gutsstatus
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Gutsstatus",
@@ -638,7 +654,7 @@
 <a id="healeffect"></a>
 ### HealEffect
 
-**Notes:** Recover player HP by `"Power"` value
+**Notes:** Instant. Recover player HP by `"Power"` value
 ```json
 {
 	"Name":"Heal",
@@ -650,7 +666,7 @@
 <a id="healdown"></a>
 ### Healdown
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Healdown",
@@ -694,7 +710,7 @@
 <a id="hitcountup"></a>
 ### Hitcountup
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Hitcountup",
@@ -706,11 +722,10 @@
 <a id="hpdraineffect"></a>
 ### HpDrainEffect
 
-**Notes:** Deals `"Power"` value of damage without killing 
+**Notes:** Deals `"Power"` value of damage without killing. Instant effect
 ```json
 {
 	"Name":"HP Drain",
-	"Duration":5,
 	"Power":2
 }
 ```
@@ -718,31 +733,52 @@
 <a id="hpregen"></a>
 ### Hpregen
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
-	"Name":"Hpregen",
+	"Name":"Restore HP Each Turn",
+	"Types":["Buff Positive Effect","Buff Hp Recovery Per Turn"],
 	"Duration":3,
-	"Power":3
+	"Trigger": "End Turn",
+	"Effect On Trigger":
+		{
+			"Buffs":[
+			{
+				"Name":"Heal",
+				"Power":4
+			}
+			],
+			"Cast":"Self"
+		}
 }
 ```
 
 <a id="ignoredefense"></a>
 ### Ignoredefense
 
-**Notes:**
+**Notes:** Ignore Defence action
 ```json
 {
-	"Name":"Ignoredefense",
-	"Duration":3,
-	"Power":3
+	"Name":"Ignore Defense",
+	"Duration":3
+}
+```
+
+<a id="ignoredefensebuffs"></a>
+### Ignoredefense
+
+**Notes:** While calculating damage dealt ignore buffs with type `"Buff Increase Defence"`
+```json
+{
+	"Name":"Ignore DEF Buffs",
+	"Duration":3
 }
 ```
 
 <a id="instakillimmunity"></a>
 ### Instakillimmunity
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Instakillimmunity",
@@ -754,7 +790,7 @@
 <a id="instapowerdown"></a>
 ### Instapowerdown
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Instapowerdown",
@@ -766,7 +802,7 @@
 <a id="instapowerup"></a>
 ### Instapowerup
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Instapowerup",
@@ -778,7 +814,7 @@
 <a id="instaresistdown"></a>
 ### Instaresistdown
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Instaresistdown",
@@ -790,7 +826,7 @@
 <a id="instaresistup"></a>
 ### Instaresistup
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Instaresistup",
@@ -802,43 +838,57 @@
 <a id="invincible"></a>
 ### Invincible
 
-**Notes:**
+**Notes:** Can include `"Hit Times"` value to specify how many hits it can endure. Otherwise buff valid for `"Duration"` of turns
 ```json
-{
-	"Name":"Invincible",
-	"Duration":3,
-	"Power":3
+{"Name":"Invincible",
+	"Duration":1,
+	"Hit Times":1
 }
 ```
 
 <a id="invinciblepierce"></a>
 ### Invinciblepierce
 
-**Notes:**
+**Notes:** While calculating damage dealt ignore buffs with type `"Buff Invincible"`
 ```json
 {
-	"Name":"Invinciblepierce",
-	"Duration":3,
-	"Power":3
+	"Name":"Ignore Invincible",
+	"Duration":3
 }
 ```
 
 <a id="livingflame"></a>
 ### Livingflame
 
-**Notes:**
+**Noted:** 
 ```json
-{
-	"Name":"Livingflame",
-	"Duration":3,
-	"Power":3
+
+{"Name":"Living Flame",
+    "Types":["Buff Positive Effect"],
+    "Duration":3,
+    "Trigger":"Damage Taken",
+    "Effect On Trigger":
+        {"Buffs":[
+            {
+				"Name":"Def Down",
+                "Duration":3,
+                "Power":3
+			},
+			{
+				"Name":"Burn",
+				"Duration":3,
+				"Power":3
+			}
+            ],
+            "Cast":"Trigger Initiator"
+        },
 }
 ```
 
 <a id="markofsin"></a>
 ### Markofsin
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Markofsin",
@@ -850,7 +900,7 @@
 <a id="masterskillvalueup"></a>
 ### Masterskillvalueup
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Masterskillvalueup",
@@ -862,10 +912,10 @@
 <a id="maxhpup"></a>
 ### Maxhpup
 
-**Notes:**
+**Notes:** Increase player's maximum HP. But doensn't heal when casted. Can be useful when using command spell to heal bc it heals 70% of maximum HP
 ```json
 {
-	"Name":"Maxhpup",
+	"Name":"Max HP Plus",
 	"Duration":3,
 	"Power":3
 }
@@ -874,35 +924,42 @@
 <a id="npgainupdmg"></a>
 ### NPGainUpDmg
 
-**Notes:**
+**Notes:** You now get NP points when you get hit
 ```json
 {
-	"Name":"NPGainUpDmg",
+	"Name":"NP Gain When Damaged",
 	"Duration":3,
-	"Power":3
+    "Trigger":"Damage Taken",
+    "Effect On Trigger":
+        {"Buffs":[
+			{
+				"Name":"NP Charge",
+				"Power":1
+			}
+            ],
+            "Cast":"Self"
+        },
 }
 ```
 
 <a id="npovercharge"></a>
 ### NPOvercharge
 
-**Notes:**
+**Notes:** If player has NP points less than needed for next overcharge while using phantasm than using next overcharge at cost of previous. If player has enought NP point for maximum lvl overcharge than this buff has no effect.
 ```json
 {
-	"Name":"NPOvercharge",
-	"Duration":3,
-	"Power":3
+	"Name":"Overcharge Up",
+	"Duration":3
 }
 ```
 
 <a id="npcharge"></a>
 ### NpCharge
 
-**Notes:**
+**Notes:** Instant. Increase NP points by `"Power"` value
 ```json
 {
-	"Name":"NpCharge",
-	"Duration":3,
+	"Name":"NP Charge",
 	"Power":3
 }
 ```
@@ -910,31 +967,29 @@
 <a id="npchargedrain"></a>
 ### NpChargeDrain
 
-**Notes:**
+**Notes:** Instant. Decrease NP points by `"Power"` value
 ```json
 {
-	"Name":"NpChargeDrain",
-	"Duration":3,
-	"Power":3
+	"Name":"NP Discharge",
+	"Power":1
 }
 ```
 
 <a id="npmultiplyupeffect"></a>
 ### NpMultiplyUpEffect
 
-**Notes:**
+**Notes:** Multiplies NP gauge points by `"Power"` value. Changing power value is not recommended. If `"Power"` is not present it count as 1.
 ```json
 {
-	"Name":"NpMultiplyUpEffect",
-	"Duration":3,
-	"Power":3
+	"Name":"Multiply NP",
+	"Power":2
 }
 ```
 
 <a id="npcardtypechange"></a>
 ### Npcardtypechange
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Npcardtypechange",
@@ -946,31 +1001,45 @@
 <a id="npchargeup"></a>
 ### Npchargeup
 
-**Notes:**
+**Notes:** Increase NP gain after succesful hit by 3 points and by 2 times accordingly
 ```json
 {
-	"Name":"Npchargeup",
+	"Name":"NP Gain Up",
 	"Duration":3,
 	"Power":3
+}
+```
+
+```json
+{
+	"Name":"NP Gain Up X",
+	"Duration":3,
+	"Power":2
 }
 ```
 
 <a id="npdamageresup"></a>
 ### Npdamageresup
 
-**Notes:**
+**Notes:** Increase defence againsts Noble Phantasm damage by 3 points and by 2 times accordingly.
 ```json
 {
-	"Name":"Npdamageresup",
+	"Name":"NP Damage Def Up",
 	"Duration":3,
 	"Power":3
 }
 ```
-
+```json
+{
+	"Name":"NP Damage Def Up X",
+	"Duration":3,
+	"Power":2
+}
+```
 <a id="npdamagetypechange"></a>
 ### Npdamagetypechange
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Npdamagetypechange",
@@ -982,7 +1051,7 @@
 <a id="npdmgupboost"></a>
 ### Npdmgupboost
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Npdmgupboost",
@@ -994,58 +1063,92 @@
 <a id="npgainturn"></a>
 ### Npgainturn
 
-**Notes:**
+**Noted:** 
 ```json
 {
-	"Name":"Npgainturn",
+	"Name":"NP Gain Each Turn",
 	"Duration":3,
-	"Power":3
+	"Trigger":"Start Turn",
+    "Effect On Trigger":
+        {"Buffs":[
+			{
+				"Name":"NP Charge",
+				"Power":1
+			}
+            ],
+            "Cast":"Self"
+        },
 }
 ```
 
 <a id="nplossturn"></a>
 ### Nplossturn
 
-**Notes:**
+**Notes:** Remember that debuff is casted to enemy, so `"Cast":"Self"` is valid. If you set it to `all enemies` then enemie will cast it on all enemies, that is you
 ```json
 {
-	"Name":"Nplossturn",
+	"Name":"Charge Down Each Turn",
+	"Types":["Buff Negative Effect"],
 	"Duration":3,
-	"Power":3
+	"Trigger":"End Turn",
+    "Effect On Trigger":
+        {"Buffs":[
+			{
+				"Name":"NP Discharge",
+				"Power":1
+			}
+            ],
+            "Cast":"Self"
+        },
 }
 ```
 
 <a id="nppowerdown"></a>
 ### Nppowerdown
 
-**Notes:**
+**Notes:** Decrease Noble Phantasm damage by 3 points and by 2 times accordingly.
 ```json
 {
-	"Name":"Nppowerdown",
+	"Name":"NP Strength Down",
 	"Duration":3,
 	"Power":3
+}
+```
+```json
+{
+	"Name":"NP Strength Down X",
+	"Duration":3,
+	"Power":2
 }
 ```
 
 <a id="nppowerup"></a>
 ### Nppowerup
 
-**Notes:**
+**Notes:** Increase Noble Phantasm damage by 3 points and by 2 times accordingly.
 ```json
 {
-	"Name":"Nppowerup",
+	"Name":"NP Strength Up",
 	"Duration":3,
 	"Power":3
+}
+```
+
+```json
+{
+	"Name":"NP Strength Up X",
+	"Duration":3,
+	"Power":2
 }
 ```
 
 <a id="npseal"></a>
 ### Npseal
 
-**Notes:**
+**Noted:**
 ```json
 {
-	"Name":"Npseal",
+	"Name":"NP Seal",
 	"Duration":3,
 	"Power":3
 }
@@ -1054,7 +1157,7 @@
 <a id="orderchangeeffect"></a>
 ### Orderchangeeffect
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Orderchangeeffect",
@@ -1079,7 +1182,7 @@
 <a id="poisonup"></a>
 ### Poisonup
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Poisonup",
@@ -1091,7 +1194,7 @@
 <a id="powerup"></a>
 ### Powerup
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Powerup",
@@ -1103,43 +1206,51 @@
 <a id="quickupstatus"></a>
 ### Quickupstatus
 
-**Notes:**
+**Notes:** [Look here](#Attackup)
 ```json
 {
-	"Name":"Quickupstatus",
+	"Name":"ATK Up",
 	"Duration":3,
 	"Power":3
+}
+```
+
+```json
+{
+	"Name":"ATK Up X",
+	"Duration":3,
+	"Power":2
 }
 ```
 
 <a id="removalresistup"></a>
 ### Removalresistup
 
-**Notes:**
+**Notes:** 
 ```json
 {
-	"Name":"Removalresistup",
-	"Duration":3,
-	"Power":3
+	"Name":"Buff Removal Resist",
+	"Duration":3
 }
 ```
 
 <a id="removedebuff"></a>
 ### Removedebuff
 
-**Notes:**
+**Notes:** Must include `"Types"` field that represents array of buffs types to be removed. Optional fields: 1. `"Amount"` - how many to remove, if not included that deletes all accurence of `"Types"`. 2. `"Order"` order where to start deleting if `"Amount"` is present. Can be either `"Oldest"` or `"Newest"` by default deletes from `"Newest"`.
 ```json
 {
-	"Name":"Removedebuff",
-	"Duration":3,
-	"Power":3
+	"Name":"Debuff Removal",
+	"Types To Remove":["Buff Negative Effect"],
+	"Amount":3,
+	"Order":"Oldest"
 }
 ```
 
 <a id="resistancedown"></a>
 ### Resistancedown
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Resistancedown",
@@ -1151,7 +1262,7 @@
 <a id="resistanceup"></a>
 ### Resistanceup
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Resistanceup",
@@ -1163,19 +1274,18 @@
 <a id="skillcooldown"></a>
 ### Skillcooldown
 
-**Notes:**
+**Notes:** Instant. Reduce skills cooldowns by `"Power"` value. Current skill included
 ```json
 {
-	"Name":"Skillcooldown",
-	"Duration":3,
-	"Power":3
+	"Name":"Reduce Skills Cooldown",
+	"Power":1
 }
 ```
 
 <a id="skillrankup"></a>
 ### Skillrankup
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Skillrankup",
@@ -1187,19 +1297,18 @@
 <a id="skillseal"></a>
 ### Skillseal
 
-**Notes:**
+**Notes:** Disables the ability to use skills
 ```json
 {
-	"Name":"Skillseal",
-	"Duration":3,
-	"Power":3
+	"Name":"Skill Seal",
+	"Duration":3
 }
 ```
 
 <a id="sleep"></a>
 ### Sleep
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Sleep",
@@ -1211,7 +1320,7 @@
 <a id="specialinvincible"></a>
 ### Specialinvincible
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Specialinvincible",
@@ -1223,7 +1332,7 @@
 <a id="starabsoprtdown"></a>
 ### Starabsoprtdown
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Starabsoprtdown",
@@ -1235,7 +1344,7 @@
 <a id="stargaindown"></a>
 ### Stargaindown
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Stargaindown",
@@ -1247,7 +1356,7 @@
 <a id="stargainturn"></a>
 ### Stargainturn
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Stargainturn",
@@ -1259,7 +1368,7 @@
 <a id="stargainup"></a>
 ### Stargainup
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Stargainup",
@@ -1271,7 +1380,7 @@
 <a id="statusdown"></a>
 ### Statusdown
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Statusdown",
@@ -1283,7 +1392,7 @@
 <a id="statusup"></a>
 ### Statusup
 
-**Notes:**
+**Noted:** Not Implemented
 ```json
 {
 	"Name":"Statusup",
@@ -1295,31 +1404,36 @@
 <a id="stunstatus"></a>
 ### Stunstatus
 
-**Notes:**
+**Noted:** 
 ```json
 {
-	"Name":"Stunstatus",
-	"Duration":3,
-	"Power":3
+	"Name":"Paralysis",
+	"Duration":3
+}
+```
+
+```json
+{
+	"Name":"Stun",
+	"Duration":3
 }
 ```
 
 <a id="surehit"></a>
 ### Surehit
 
-**Notes:**
+**Notes:** Ingore Evade buffs during damage calculation
 ```json
 {
-	"Name":"Surehit",
-	"Duration":3,
-	"Power":3
+	"Name":"Sure Hit",
+	"Duration":3
 }
 ```
 
 <a id="tauntup"></a>
 ### Tauntup
 
-**Notes:**
+**Notes:** Difficult to implement, will be in next updates
 ```json
 {
 	"Name":"Tauntup",
@@ -1331,10 +1445,10 @@
 <a id="underworldprotecc"></a>
 ### Underworldprotecc
 
-**Notes:**
+**Notes:** Not Implemented
 ```json
 {
-	"Name":"Underworldprotecc",
+	"Name":"Underworld Protecc",
 	"Duration":3,
 	"Power":3
 }

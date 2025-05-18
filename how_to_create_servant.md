@@ -96,7 +96,7 @@ All berserkers by default has Mad Enhancement that removes the ability to use sk
 So what about second one? It says she has literaly engine inside her so we can interpret it as NP gauge charge per 2 turn.
 
 This is **PASSIVE** skill so it work **CONSTANTLY** we need to add special variable for it
-```json
+```GDScript
 var passive_skills=[
 	{"Name":"Altereactor",
 		"Types":["Buff Positive Effect"],
@@ -104,7 +104,7 @@ var passive_skills=[
 		"Power":2,
 		"Effect On Trigger":
 			{"Buffs":[
-				{"Name":"NP Gauge",
+				{"Name":"NP Charge",
 					"Duration":0,
 					"Power":1}
 				],
@@ -153,7 +153,7 @@ We do have neither Quick or Arts of Buster cards in boardgame-like game so lets 
                 "Power":2},
             {"Name":"Heal",
                 "Power":7},
-            {"Name":"Heal Each Turn",
+            {"Name":"Restore HP Each Turn",
                 "Types":["Buff Positive Effect"],
                 "Duration":3,
                 "Trigger": "End Turn",
@@ -412,7 +412,7 @@ var passive_skills=[
 		"Power":2,
 		"Effect On Trigger":
 			{"Buffs":[
-				{"Name":"NP Gauge",
+				{"Name":"NP Charge",
 					"Duration":0,
 					"Power":1}
 				],
@@ -436,7 +436,7 @@ var skills={
                 "Power":3},
             {"Name":"Heal",
                 "Power":7},
-            {"Name":"Heal Each Turn",
+            {"Name":"Restore HP Each Turn",
                 "Types":["Buff Positive Effect"],
                 "Duration":3,
                 "Trigger": "End Turn",

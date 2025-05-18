@@ -1,5 +1,10 @@
 # Skills
 
+# CAN BE OUTDATED!!!!!
+# WAS WRITTEN ON EARLY DEVELOPMENT
+
+
+
 У каждого слуги есть по 3 основных скилла и несколько классовых умений.
 
 Все скиллы записываются в `var skills` в файле слуги и представляет собой большой json.
@@ -57,8 +62,8 @@
 Используются для наложения баффов при определенном условии.
 Расмотрим пример задания баффа на восстановление ХП в конце.
 ```json
-{"Name":"Heal Each Turn",
-    "Types":["Buff Positive Effect"],#Обязательное поле, так как "Heal Each Turn" не задано в Globals, иначе возникнут ошибки
+{"Name":"Restore HP Each Turn",
+    "Types":["Buff Positive Effect"],
     "Duration":5,
     "Trigger": "End Turn",#Сам триггер, то есть сработает При Конце хода
     "Effect On Trigger":#Эффект что произойдет при вышеупомянотом условии
