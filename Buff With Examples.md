@@ -16,8 +16,8 @@ TBA | To be added in future, difference from Low is that it require more time to
 | ![Attackdown icon](buffs_icons/Attackdown.webp) Attackdown | Done       | [Notes](#attackdown)                           |
 | ![Attackup icon](buffs_icons/Attackup.webp) Attackup | Done       | [Notes](#attackup)                             |
 | ![Avoid icon](buffs_icons/Avoid.webp) Avoid           | Done       | [Notes](#avoid)                                |
-| ![BuffBlock icon](buffs_icons/BuffBlock.webp) BuffBlock | Undebugged       | [Notes](#buffblock)                            |
-| ![BuffRemoval icon](buffs_icons/BuffRemoval.webp) BuffRemoval | Undebugged       | [Notes](#buffremoval)                          |
+| ![BuffBlock icon](buffs_icons/BuffBlock.webp) BuffBlock | Done       | [Notes](#buffblock)                            |
+| ![BuffRemoval icon](buffs_icons/BuffRemoval.webp) BuffRemoval | Done       | [Notes](#buffremoval)                          |
 | ![Buffatk icon](buffs_icons/Buffatk.webp) Buffatk       | Done       | [Notes](#buffatk)                              |
 | ![Buffregen icon](buffs_icons/Buffregen.webp) Buffregen | Done       | [Notes](#buffregen)                            |
 | ![Burn icon](buffs_icons/Burn.webp) Burn             | Done       | [Notes](#burn)                                 |
@@ -25,7 +25,7 @@ TBA | To be added in future, difference from Low is that it require more time to
 | ![Burnup icon](buffs_icons/Burnup.webp) Burnup         | Low       | [Notes](#burnup)                               |
 | ![Busterupstatus icon](buffs_icons/Busterupstatus.webp) Busterupstatus | None       | [Notes](#busterupstatus)                       |
 | ![Cardtypechange icon](buffs_icons/Cardtypechange.webp) Cardtypechange | None       | [Notes](#cardtypechange)                       |
-| ![Changeclass icon](buffs_icons/Changeclass.webp) Changeclass | Undebugged       | [Notes](#changeclass)                          |
+| ![Changeclass icon](buffs_icons/Changeclass.webp) Changeclass | Done       | [Notes](#changeclass)                          |
 | ![Charmstatus icon](buffs_icons/Charmstatus.webp) Charmstatus | TBA       | [Notes](#charmstatus)                          |
 | ![Critattackresdown icon](buffs_icons/Critattackresdown.webp) Critattackresdown | Low       | [Notes](#critattackresdown)                    |
 | ![Critchanceresup icon](buffs_icons/Critchanceresup.webp) Critchanceresup | Done       | [Notes](#critchanceresup)                      |
@@ -37,25 +37,25 @@ TBA | To be added in future, difference from Low is that it require more time to
 | ![DeathBuffIcon icon](buffs_icons/DeathBuffIcon.webp) DeathBuffIcon | TBA       | [Notes](#deathbufficon)                        |
 | ![DeathEvasion icon](buffs_icons/DeathEvasion.webp) DeathEvasion | Low       | [Notes](#deathevasion)                         |
 | ![Debuffatk icon](buffs_icons/Debuffatk.webp) Debuffatk | Done       | [Notes](#debuffatk)                            |
-| ![Debuffimmune icon](buffs_icons/Debuffimmune.webp) Debuffimmune | Undebugged       | [Notes](#debuffimmune)                         |
+| ![Debuffimmune icon](buffs_icons/Debuffimmune.webp) Debuffimmune | Done       | [Notes](#debuffimmune)                         |
 | ![Debuffregen icon](buffs_icons/Debuffregen.webp) Debuffregen | Done       | [Notes](#debuffregen)                          |
 | ![Defensedown icon](buffs_icons/Defensedown.webp) Defensedown | Done       | [Notes](#defensedown)                          |
 | ![Defenseup icon](buffs_icons/Defenseup.webp) Defenseup | Done       | [Notes](#defenseup)                            |
-| ![DelayedBuff icon](buffs_icons/DelayedBuff.webp) DelayedBuff | Undebugged       | [Notes](#delayedbuff)                          |
-| ![DelayedDebuff icon](buffs_icons/DelayedDebuff.webp) DelayedDebuff | Undebugged       | [Notes](#delayeddebuff)                        |
+| ![DelayedBuff icon](buffs_icons/DelayedBuff.webp) DelayedBuff | Done       | [Notes](#delayedbuff)                          |
+| ![DelayedDebuff icon](buffs_icons/DelayedDebuff.webp) DelayedDebuff | Done       | [Notes](#delayeddebuff)                        |
 | ![Disablesunlightfield icon](buffs_icons/Disablesunlightfield.webp) Disablesunlightfield | TBA       | [Notes](#disablesunlightfield)                 |
 | ![Dragontrait icon](buffs_icons/Dragontrait.webp) Dragontrait | Done       | [Notes](#dragontrait)                          |
 | ![Eternalsleep icon](buffs_icons/Eternalsleep.webp) Eternalsleep | Low       | [Notes](#eternalsleep)                         |
 | ![Facelessmoon icon](buffs_icons/Facelessmoon.webp) Facelessmoon | Done       | [Notes](#facelessmoon)                         |
 | ![GainStars icon](buffs_icons/GainStars.webp) GainStars | None       | [Notes](#gainstars)                            |
-| ![Gutsbuff icon](buffs_icons/Gutsbuff.webp) Gutsbuff | Undebugged       | [Notes](#gutsbuff)                             |
-| ![Gutsstatus icon](buffs_icons/Gutsstatus.webp) Gutsstatus | Undebugged       | [Notes](#gutsstatus)                           |
+| ![Gutsbuff icon](buffs_icons/Gutsbuff.webp) Gutsbuff | Ddone       | [Notes](#gutsbuff)                             |
+| ![Gutsstatus icon](buffs_icons/Gutsstatus.webp) Gutsstatus | Low       | [Notes](#gutsstatus)                           |
 | ![HealEffect icon](buffs_icons/HealEffect.webp) HealEffect | Done       | [Notes](#healeffect)                           |
 | ![Healdown icon](buffs_icons/Healdown.webp) Healdown | Low       | [Notes](#healdown)                             |
 | ![Healpowup icon](buffs_icons/Healpowup.webp) Healpowup | Low       | [Notes](#healpowup)                            |
 | ![Healup icon](buffs_icons/Healup.webp) Healup         | Done       | [Notes](#healup)                               |
 | ![Hitcountup icon](buffs_icons/Hitcountup.webp) Hitcountup | Low       | [Notes](#hitcountup)                           |
-| ![HpDrainEffect icon](buffs_icons/HpDrainEffect.webp) HpDrainEffect | Undebugged       | [Notes](#hpdraineffect)                        |
+| ![HpDrainEffect icon](buffs_icons/HpDrainEffect.webp) HpDrainEffect | Done       | [Notes](#hpdraineffect)                        |
 | ![Hpregen icon](buffs_icons/Hpregen.webp) Hpregen       | Done       | [Notes](#hpregen)                              |
 | ![Ignoredefense icon](buffs_icons/Ignoredefense.webp) Ignoredefense | Done       | [Notes](#ignoredefense)                        |
 | ![Instakillimmunity icon](buffs_icons/Instakillimmunity.webp) Instakillimmunity | TBA       | [Notes](#instakillimmunity)                    |
@@ -68,29 +68,29 @@ TBA | To be added in future, difference from Low is that it require more time to
 | ![Livingflame icon](buffs_icons/Livingflame.webp) Livingflame | Done       | [Notes](#livingflame)                          |
 | ![Markofsin icon](buffs_icons/Markofsin.webp) Markofsin | Low       | [Notes](#markofsin)                            |
 | ![Masterskillvalueup icon](buffs_icons/Masterskillvalueup.webp) Masterskillvalueup | Low       | [Notes](#masterskillvalueup)                   |
-| ![Maxhpup icon](buffs_icons/Maxhpup.webp) Maxhpup | Undebugged       | [Notes](#maxhpup)                              |
-| ![NPGainUpDmg icon](buffs_icons/NPGainUpDmg.webp) NPGainUpDmg | Undebugged       | [Notes](#npgainupdmg)                          |
-| ![NPOvercharge icon](buffs_icons/NPOvercharge.webp) NPOvercharge | Undebugged       | [Notes](#npovercharge)                         |
+| ![Maxhpup icon](buffs_icons/Maxhpup.webp) Maxhpup | Done       | [Notes](#maxhpup)                              |
+| ![NPGainUpDmg icon](buffs_icons/NPGainUpDmg.webp) NPGainUpDmg | Done       | [Notes](#npgainupdmg)                          |
+| ![NPOvercharge icon](buffs_icons/NPOvercharge.webp) NPOvercharge | Done       | [Notes](#npovercharge)                         |
 | ![NpCharge icon](buffs_icons/NpCharge.webp) NpCharge | Done       | [Notes](#npcharge)                             |
-| ![NpChargeDrain icon](buffs_icons/NpChargeDrain.webp) NpChargeDrain | Undebugged       | [Notes](#npchargedrain)                        |
-| ![NpMultiplyUpEffect icon](buffs_icons/NpMultiplyUpEffect.webp) NpMultiplyUpEffect | Undebugged       | [Notes](#npmultiplyupeffect)                   |
+| ![NpChargeDrain icon](buffs_icons/NpChargeDrain.webp) NpChargeDrain | Done       | [Notes](#npchargedrain)                        |
+| ![NpMultiplyUpEffect icon](buffs_icons/NpMultiplyUpEffect.webp) NpMultiplyUpEffect | Done       | [Notes](#npmultiplyupeffect)                   |
 | ![Npcardtypechange icon](buffs_icons/Npcardtypechange.webp) Npcardtypechange | TBA       | [Notes](#npcardtypechange)                     |
 | ![Npchargeup icon](buffs_icons/Npchargeup.webp) Npchargeup | Done       | [Notes](#npchargeup)                           |
 | ![Npdamageresup icon](buffs_icons/Npdamageresup.webp) Npdamageresup | Low       | [Notes](#npdamageresup)                        |
 | ![Npdamagetypechange icon](buffs_icons/Npdamagetypechange.webp) Npdamagetypechange | TBA       | [Notes](#npdamagetypechange)                   |
 | ![Npdmgupboost icon](buffs_icons/Npdamageupboost.webp) Npdamageupboost | Low       | [Notes](#npdmgupboost)                         |
-| ![Npgainturn icon](buffs_icons/Npgainturn.webp) Npgainturn | Undebugged       | [Notes](#npgainturn)                           |
-| ![Nplossturn icon](buffs_icons/Nplossturn.webp) Nplossturn | Undebugged       | [Notes](#nplossturn)                         |
+| ![Npgainturn icon](buffs_icons/Npgainturn.webp) Npgainturn | Done       | [Notes](#npgainturn)                           |
+| ![Nplossturn icon](buffs_icons/Nplossturn.webp) Nplossturn | Done       | [Notes](#nplossturn)                         |
 | ![Nppowerdown icon](buffs_icons/Nppowerdown.webp) Nppowerdown | Done       | [Notes](#nppowerdown)                          |
 | ![Nppowerup icon](buffs_icons/Nppowerup.webp) Nppowerup | Done       | [Notes](#nppowerup)                            |
-| ![Npseal icon](buffs_icons/Npseal.webp) Npseal         | Undebugged       | [Notes](#npseal)                               |
+| ![Npseal icon](buffs_icons/Npseal.webp) Npseal         | Done       | [Notes](#npseal)                               |
 | ![Orderchangeeffect icon](buffs_icons/Orderchangeeffect.webp) Orderchangeeffect | TBA       | [Notes](#orderchangeeffect)                    |
 | ![Poison icon](buffs_icons/Poison.webp) Poison         | Done       | [Notes](#poison)                               |
 | ![Poisonup icon](buffs_icons/Poisonup.webp) Poisonup | Low       | [Notes](#poisonup)                             |
 | ![Powerup icon](buffs_icons/Powerup.webp) Powerup       | TBA       | [Notes](#powerup)                              |
 | ![Quickupstatus icon](buffs_icons/Quickupstatus.webp) Quickupstatus | Done       | [Notes](#quickupstatus)                        |
-| ![Removalresistup icon](buffs_icons/Removalresistup.webp) Removalresistup | Undebugged       | [Notes](#removalresistup)                      |
-| ![Removedebuff icon](buffs_icons/Removedebuff.webp) Removedebuff | Undebugged       | [Notes](#removedebuff)                         |
+| ![Removalresistup icon](buffs_icons/Removalresistup.webp) Removalresistup | Done       | [Notes](#removalresistup)                      |
+| ![Removedebuff icon](buffs_icons/Removedebuff.webp) Removedebuff | Done       | [Notes](#removedebuff)                         |
 | ![Resistancedown icon](buffs_icons/Resistancedown.webp) Resistancedown | TBA       | [Notes](#resistancedown)                       |
 | ![Resistanceup icon](buffs_icons/Resistanceup.webp) Resistanceup | TBA       | [Notes](#resistanceup)                         |
 | ![Skillcooldown icon](buffs_icons/Skillcooldown.webp) Skillcooldown | Done       | [Notes](#skillcooldown)                        |
@@ -240,7 +240,7 @@ TBA | To be added in future, difference from Low is that it require more time to
 <a id="burn"></a>
 ### Burn
 
-**Notes:** Burn, curse and poison all acts the same. You can change `"Trigger"` to `"Start Turn"` to damage at the start of the turn. Player takes `"Power"` value of damage
+**Notes:** Burn, curse and poison all acts the same. You can change `"Trigger"` to `"Turn Started"` to damage at the start of the turn. Player takes `"Power"` value of damage
 ```json
 {
 	"Name":"Burn",
@@ -301,7 +301,9 @@ TBA | To be added in future, difference from Low is that it require more time to
 <a id="changeclass"></a>
 ### Changeclass
 
-**Notes:** Must include `"Class"` field, must be one out of `["Saber","Archer","Lancer","Rider","Caster","Assassin","Berserker","Ruler","Avenger","Moon Cancer","Alter Ego","Foreigner","Pretender","Shielder","Beast"]` otherwise it not works and all get_player_class function calls return default servant class
+**Notes:** Must include `"Class"` field, must be one out of `["Saber","Archer","Lancer","Rider","Caster","Assassin","Berserker","Ruler","Avenger","Moon Cancer","Alter Ego","Foreigner","Pretender","Shielder","Beast"]` otherwise it not works and all get_player_class function calls return default servant class.
+
+Currently useless
 ```json
 {
 	"Name":"Class Change",
@@ -393,7 +395,7 @@ TBA | To be added in future, difference from Low is that it require more time to
 <a id="curse"></a>
 ### Curse
 
-**Notes:** Burn, curse and posion all acts the same. You can change `"Trigger"` to `"Start Turn"` to damage at the start of the turn. Player takes `"Power"` value of damage
+**Notes:** Burn, curse and posion all acts the same. You can change `"Trigger"` to `"Turn Started"` to damage at the start of the turn. Player takes `"Power"` value of damage
 ```json
 {"Name":"Curse",
 	"Duration":5,
@@ -539,11 +541,13 @@ TBA | To be added in future, difference from Low is that it require more time to
 	"Trigger":"Delayed Effect",
 	"Effect After Turns":3,
 	"Effect On Trigger":[
-		{
-			"Name":"Def Up X",
-			"Duration":3,
-			"Power":3
-		}
+		{"Buffs":[
+			{
+				"Name":"Def Up X",
+				"Duration":3,
+				"Power":3
+			}],
+		"Cast":"self"},
 	]
 }
 ```
@@ -559,11 +563,13 @@ TBA | To be added in future, difference from Low is that it require more time to
 	"Trigger":"Delayed Effect",
 	"Effect After Turns":3,
 	"Effect On Trigger":[
-		{
-			"Name":"Def Down X",
-			"Duration":3,
-			"Power":3
-		}
+		{"Buffs":[
+			{
+				"Name":"Def Down X",
+				"Duration":3,
+				"Power":3
+			}],
+		"Cast":"self"},
 	]
 }
 ```
@@ -924,7 +930,7 @@ TBA | To be added in future, difference from Low is that it require more time to
 <a id="npgainupdmg"></a>
 ### NPGainUpDmg
 
-**Notes:** You now get NP points when you get hit
+**Notes:** You get NP points when you get hit
 ```json
 {
 	"Name":"NP Gain When Damaged",
@@ -1068,7 +1074,7 @@ TBA | To be added in future, difference from Low is that it require more time to
 {
 	"Name":"NP Gain Each Turn",
 	"Duration":3,
-	"Trigger":"Start Turn",
+	"Trigger":"Turn Started",
     "Effect On Trigger":
         {"Buffs":[
 			{
@@ -1145,7 +1151,7 @@ TBA | To be added in future, difference from Low is that it require more time to
 <a id="npseal"></a>
 ### Npseal
 
-**Noted:**
+**Noted:** Owner cant use phantasm
 ```json
 {
 	"Name":"NP Seal",
@@ -1169,7 +1175,7 @@ TBA | To be added in future, difference from Low is that it require more time to
 <a id="poison"></a>
 ### Poison
 
-**Notes:** Burn, curse and poison all acts the same. You can change `"Trigger"` to `"Start Turn"` to damage at the start of the turn. Player takes `"Power"` value of damage
+**Notes:** Burn, curse and poison all acts the same. You can change `"Trigger"` to `"Turn Started"` to damage at the start of the turn. Player takes `"Power"` value of damage
 ```json
 {
 	"Name":"Burn",
