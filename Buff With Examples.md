@@ -111,6 +111,93 @@ TBA | To be added in future, difference from Low is that it require more time to
 
 ---
 
+
+## Exclusive Buffs
+
+<a id="dice_plus"></a>
+### Dice +
+
+**Noted:** Increase main dice result by power when rolling specific action, one action per buff. Actions:`"Parry"`, `"Defence"`, `"Evade"`, `"Attack"`
+```json
+{
+	"Name":"Dice +",
+	"Action":"Evade",
+	"Duration":3,
+	"Power":1
+},
+```
+
+<a id="condition_buff"></a>
+### Condition Buff
+
+**Notes:** Wrapup of buff and buff only active if condition is true.
+
+`"Who To Check"` can be `"Enemie"` (at least one enemie satisfies the condition), `"Self"` (buff owner)
+
+`"What To Check"` can be `"Magic Power"`, `"Magic Resistance"`, `"Magic Rank"`, `"Attack Power"`, `"Trait"`, `"Attack Range"`, `"Attribute"`, `"Ideology"`, `"Class"`, `"HP"`, `"Gender"`, `"Strength"`, `"Agility"`, `"Endurance"`, `"Luck"`,  `"Buff Name"`, `"Field"`, `"Time"`, `""`, `""`, `""`, `""`
+
+And then you can add one of `"Bigger Than"`, `"Smaller Than"`, `"Exact"`
+
+For `"Buff Name"`, `"Attribute"`, `"Ideology"`, `"Class"`, `"Gender"`,`"Trait"`, `"Field"` must be `"Exact"` and be array type.
+
+`"Field"` is the same for every player
+
+`"Time"` can only be `"Day"` or `"Night"`
+**Needs More Debugging**
+```GDScript
+{
+	"Name":"ATK Up",
+	"Condition":{
+		"Who To Check":"Self",
+		"What To Check":"Buff Name",
+		"Exact":["Black Barrel","Def Down"]#Atk Up is working if player has at least one buff name from array
+	},
+	"Duration":3,
+	"Power":4
+}
+```
+
+```json
+{
+	"Name":"ATK Up",
+	"Condition":{
+		"Who To Check":"Self",
+		"What To Check":"Magic Power",
+		"Bigger Than":0
+	},
+	"Duration":3,
+	"Power":4
+}
+```
+
+<a id="buff_absorb"></a>
+### Absorb buff
+
+**Notes:** If any enemie uses buff name from array `"Buffs Names"` then it is redirected to buff owner
+
+```json
+{
+	"Name":"Absorb Buffs",
+	"Duration":3,
+	"Buffs Names":["Heal","ATK Up"]
+}
+```
+
+
+<a id="change_field"></a>
+### Field Change
+
+**Notes:** If any enemie uses buff name from array `"Buffs Names"` then it is redirected to buff owner
+
+Duration can only be int type
+```json
+{
+	"Name":"Field Change",
+	"Duration":3,
+	"Field Name":"Forest"
+}
+```
+
 ## Detailed description and Examples
 
 <a id="absorbcurse"></a>
@@ -184,12 +271,13 @@ TBA | To be added in future, difference from Low is that it require more time to
 <a id="buffblock"></a>
 ### BuffBlock
 
-**Notes:** *Can* Include `"Uses"` field which indicates how many buffs it can block
+**Notes:** *Can* Include `"Uses"` field which indicates how many buffs it can block. Can include optional field `"Types To Block"` that specify buff types to block, default value present in example
 ```json
 {
 	"Name":"Nullify Buff",
 	"Duration":3,
-	"Uses":2
+	"Uses":2,
+	"Types To Block":["Buff Positive Effect"]
 }
 ```
 
@@ -246,7 +334,8 @@ TBA | To be added in future, difference from Low is that it require more time to
 	"Name":"Burn",
 	"Duration":5,
 	"Power":2,
-	"Trigger":"End Turn"
+	"Trigger":"End Turn",
+	"Effect On Trigger":"Take Damage By Power"
 }
 ```
 
@@ -397,10 +486,12 @@ Currently useless
 
 **Notes:** Burn, curse and posion all acts the same. You can change `"Trigger"` to `"Turn Started"` to damage at the start of the turn. Player takes `"Power"` value of damage
 ```json
-{"Name":"Curse",
+{
+	"Name":"Curse",
 	"Duration":5,
 	"Power":2,
-	"Trigger":"End Turn"
+	"Trigger":"End Turn",
+	"Effect On Trigger":"Take Damage By Power"
 }
 ```
 
@@ -443,7 +534,7 @@ Currently useless
 <a id="debuffatk"></a>
 ### Debuffatk
 
-**Noted:** Not Implemented
+**Noted:** 
 ```json
 {"Name":"Def Down on Attack",
 	"Trigger": "Success Attack",
@@ -699,7 +790,7 @@ Currently useless
 **Notes:** Increase heal **recieved** by 2 points and by 2 times accordingly.
 ```json
 {
-	"Name":"HP Recovery Up X",
+	"Name":"HP Recovery Up",
 	"Duration":6,
 	"Power":2
 }
@@ -787,7 +878,7 @@ Currently useless
 **Noted:** Not Implemented
 ```json
 {
-	"Name":"Instakillimmunity",
+	"Name":"Instant-Kill Immunity",
 	"Duration":3,
 	"Power":3
 }
@@ -1007,12 +1098,12 @@ Currently useless
 <a id="npchargeup"></a>
 ### Npchargeup
 
-**Notes:** Increase NP gain after succesful hit by 3 points and by 2 times accordingly
+**Notes:** Increase NP gain after succesful hit by 1 point and by 2 times accordingly
 ```json
 {
 	"Name":"NP Gain Up",
 	"Duration":3,
-	"Power":3
+	"Power":1
 }
 ```
 
@@ -1178,10 +1269,11 @@ Currently useless
 **Notes:** Burn, curse and poison all acts the same. You can change `"Trigger"` to `"Turn Started"` to damage at the start of the turn. Player takes `"Power"` value of damage
 ```json
 {
-	"Name":"Burn",
+	"Name":"Poison",
 	"Duration":5,
 	"Power":2,
-	"Trigger":"End Turn"
+	"Trigger":"End Turn",
+	"Effect On Trigger":"Take Damage By Power"
 }
 ```
 
@@ -1410,7 +1502,7 @@ Currently useless
 <a id="stunstatus"></a>
 ### Stunstatus
 
-**Noted:** 
+**Noted:** Firtly checking paralysis status and THEN buffs duration reduced
 ```json
 {
 	"Name":"Paralysis",
@@ -1451,11 +1543,10 @@ Currently useless
 <a id="underworldprotecc"></a>
 ### Underworldprotecc
 
-**Notes:** Not Implemented
+**Notes:** just black buff
 ```json
 {
-	"Name":"Underworld Protecc",
+	"Name":"Blessing of Kur",
 	"Duration":3,
-	"Power":3
 }
 ```

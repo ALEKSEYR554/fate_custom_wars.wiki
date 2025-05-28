@@ -362,8 +362,11 @@ const default_stats={
 	"hp":38,
 	"servant_class":"Berserker",
 	"ideology":["Neutral","Evil"],
+	"gender":"Female",
+	"attribute":"Star",
 	"attack_range":1,#most berserkers has range=1
 	"attack_power":5,#check table info
+	"strength":"A",
 	"agility":"B",
 	"endurance":"B",
 	"luck":"C",
@@ -381,14 +384,15 @@ var hp
 var luck
 var magic
 var traits=[]
-
+var strength
 var buffs=[]
 var skill_cooldowns=[]
 var additional_moves=0
 var additional_attack=0
 var current_weapon="Scythe"#if character doen't have weapon then dont touch it
 var phantasm_charge=0
-
+var attribute
+var gender
 func _ready():
 	servant_class=default_stats["servant_class"]
 	ideology=default_stats["ideology"]
@@ -400,6 +404,9 @@ func _ready():
 	magic=default_stats["magic"]
 	luck=default_stats["luck"]
 	traits=default_stats["traits"]
+	strength=default_stats["strength"]
+	attribute=default_stats["attribute"]
+	gender=default_stats["gender"]
 	for i in skills.size():
 		skill_cooldowns.append(0)
 	pass # Replace with function body.
@@ -424,32 +431,32 @@ var skills={
 	"Type":"Buff Granting",
 	"Rank":"EX",
 	"Cooldown":7,
-	"Description":"∞ Chestnut Paste: EX - Restores own health by 7 points, then restores own health by 4 points over three turns, and also increases Strength by 3 points for three attacks and for three turns. (Cooldown - 7)",
+	"Description":"Бесконечная Каштановая Паста: ЕХ - Восполняет своё здоровье по 7 очков, после чего восполняет своё здоровье на протяжении трёх ходов по 4 очка, а также увеличивает силу на 3 очка на три удара и на три хода. . (Cooldown - 7)",
 	
 	"Effect":[
 		{"Buffs":[
-            {"Name":"ATK Up",
-                "Trigger": "Success Attack",
-                "Types":["Buff Positive Effect"],
-                "Total Trigger Uses":3,
-                "Duration":3,
-                "Power":3},
-            {"Name":"Heal",
-                "Power":7},
-            {"Name":"Restore HP Each Turn",
-                "Types":["Buff Positive Effect"],
-                "Duration":3,
-                "Trigger": "End Turn",
-                "Effect On Trigger":
-                    {"Buffs":[
-                        {"Name":"Heal",
-                            "Power":4}
-                        ],
-                        "Cast":"Self"
-                    }}
-            ],
-        "Cast":"Self"
-        },
+			{"Name":"ATK Up",
+				"Trigger": "Success Attack",
+				"Types":["Buff Positive Effect"],
+				"Total Trigger Uses":3,
+				"Duration":3,
+				"Power":3},
+			{"Name":"Heal",
+				"Power":7},
+			{"Name":"Restore HP Each Turn",
+				"Types":["Buff Positive Effect","Buff Hp Recovery Per Turn"],
+				"Duration":3,
+				"Trigger": "End Turn",
+				"Effect On Trigger":
+					{"Buffs":[
+						{"Name":"Heal",
+							"Power":4}
+						],
+						"Cast":"Self"
+					}}
+			],
+		"Cast":"Self"
+		},
 	]
 },
 
@@ -457,19 +464,19 @@ var skills={
 	"Type":"Buff Granting",
 	"Rank":"C+",
 	"Cooldown":9,
-	"Description":"Instantaneous Shadowless Blade: C+ - Increases own Agility (Rolled result during dodge will be higher by one) for three turns, and also increases the chance of critical attacks (1 and 6 on the second die are considered a critical attack) for three turns. (Cooldown - 9)",
+	"Description":"Клинок Мгновенно Вылезший из Тьмы: С+ - Увеличивает свою ловкость (Выпадаемый результат при уклонении будет выше на один) на три хода, а также увеличивает шанс критических атак (1 и 6 на втором кубике считаются критической атакой) на три хода. (Куллдаун - 9)",
 	
 	"Effect":[
 		{"Buffs":[
 			{"Name":"Dice +",
-                "Action":"Evade",
+				"Action":"Evade",
 				"Duration":3,
 				"Power":1#1 point
-            },
-            {"Name":"Critical Hit Rate Up",
-                "Crit Chances":[1,6],
-                "Duration":3
-            }
+			},
+			{"Name":"Critical Hit Rate Up",
+				"Crit Chances":[1,6],
+				"Duration":3
+			}
 				],
 		"Cast":"Self"}
 		]
@@ -479,16 +486,16 @@ var skills={
 	"Type":"Buff Granting",
 	"Rank":"C",
 	"Cooldown":7,
-	"Description":"Sovereign's Invisible Hand: C - Increases Strength for self and allies by 2 points for three turns, and also increases their chance of critical attacks (1 and 6 on the second die are considered a critical attack) for three turns. (Cooldown - 7)",
+	"Description":"Невидимая Рука Правителя: С - Увеличивает себе и своим союзникам силу на 2 очка на три хода, а также увеличивает им шанс критических атак (1 и 6 на втором кубике считается критической атакой) на три хода. (Куллдаун - 7)",
 	
 	"Effect":[
 		{"Buffs":[
 			{"Name":"ATK Up",
 				"Duration":3,
 				"Power":2},
-            {"Name":"Critical Hit Rate Up",
-                "Crit Chances":[1,6],
-                "Duration":3}
+			{"Name":"Critical Hit Rate Up",
+				"Crit Chances":[1,6],
+				"Duration":3}
 			],
 			"Cast":"All Allies"}
 		]
@@ -497,12 +504,12 @@ var skills={
 	"Type":"Buff Granting",
 	"Rank":"C",
 	"Cooldown":15,
-	"Description":"Doubles Strength, but loses the ability to use more than one skill. (Cannot be activated during active skills) (Cooldown - 15)",
+	"Description":"Увеличивает силу вдвое, но теряется возможность использовать больше одного навыка. (Нельзя активировать во время активных навыков) (Куллдаун - 15)",
 	"Effect":[
 	{"Buffs":[
 		{"Name":"Madness Enhancement",
 		"Duration":3,
-        "Can Use 1 Skill":true,
+		"Can Use 1 Skill":true,
 		"Power":2}
 		],
 	"Cast":"Self"}
@@ -512,31 +519,31 @@ var skills={
 var phantasms={
 	"Cross Calibur":{
 		"Rank":"EX",
-		"Description":"""Cross-Calibur: Deals 7 damage to one opponent within a radius of three cells. If the opponent is a Saber, the damage dealt is increased by 3 points. If the opponent has a Good Alignment, the damage dealt is increased by 3.
-Overcharge: Deals 14 damage to one opponent within a radius of three cells. If the opponent is a Saber, the damage dealt is increased by 3 points. If the opponent has a Good Alignment, the damage dealt is increased by 3. 
+		"Description":"""Кросс-Калибур: Наносит 7 урона одному противнику в радиусе трёх клеток. Если противник Сэйбер, то наносимый урон увеличивается на 3 очка. Если Противник имеет Добропорядочное Мировоззрение, то наносимый урон увеличивается на 3.
+Оверчардж: Наносит 14 урона одному противнику в радиусе трёх клеток. Если противник Сэйбер, то наносимый урон увеличивается на 3 очка. Если Противник имеет Добропорядочное Мировоззрение, то наносимый урон увеличивается на 3. 
 	""",
 		"Overcharges":
 			{"Default":
 				{"Cost":6,"Attack Type":"Single In Range","Range":3,"Damage":7,
 				"Phantasm Buffs":[
-                    {"Name":"ATK Up Against Class",
-                        "Class":"Saber",
-                        "Power":3},
-                    {"Name":"ATK Up Against Alignment",
-                        "Alignment":"Good",
-                        "Power":3},
-                    ]
+					{"Name":"ATK Up Against Class",
+						"Class":"Saber",
+						"Power":3},
+					{"Name":"ATK Up Against Alignment",
+						"Alignment":"Good",
+						"Power":3},
+					]
 				},
 			"Overcharge":
 				{"Cost":12,"Attack Type":"Single In Range","Range":3,"Damage":14,
 				"Phantasm Buffs":[
-                    {"Name":"ATK Up Against Class",
-                        "Class":"Saber",
-                        "Power":3},
-                    {"Name":"ATK Up Against Alignment",
-                        "Alignment":"Good",
-                        "Power":3},
-                    ]
+					{"Name":"ATK Up Against Class",
+						"Class":"Saber",
+						"Power":3},
+					{"Name":"ATK Up Against Alignment",
+						"Alignment":"Good",
+						"Power":3},
+					]
 				},
 		}
 	}
