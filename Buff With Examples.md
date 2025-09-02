@@ -198,6 +198,114 @@ Duration can only be int type
 }
 ```
 
+
+<a id="summon"></a>
+### Summon
+
+**Notes:** Summons a servant or mount under the control of the skill user. Accepts many parameters, below are the standard parameters, if they are the same, then you can leave them out.
+
+
+`"Servant Data Location"` specify where 'servant' folder is located can be 
+"Main": Folder is located in 'servants' folder in user folder
+"Sub": Folder is a subfolder of summoner folder
+
+example:
+``` 
+Bunyan summons Rama from default servants
+servants/Bunyan
+servants/Rama
+
+example: Bunyan summons Horse from sub folder
+servants/Bunyan
+servants/Bunyan/Horse
+```
+
+
+Duration can only be int type
+```json
+{
+		"Buffs":
+			[{#legit servant example
+				"Name":"Summon",#name of skill do not change
+				"Duration":-1,#how many turns summon will live default is untill it dies
+				"Summon Name":"rama",#name of servant to summon
+				"Servant":true,#gets 3 actions points instead 0
+				"Skills Enabled":false,
+				"One Time Skills":false,#if skills can be used only onces
+				"Can Use Phantasm":false,
+				"Disappear After Summoner Death":true,
+				"Mount":false,
+				"Require Riding Skill":false,#if mount reqire riding passive skill
+				"Can Be Played":true,#you wont be killing with horse, do you?
+				"Can Attack":true,
+				"Can Evade":true,
+				"Can Defence":true,
+				"Can Parry":true,
+				"Move Points":1,
+				"Attack Points":1,
+				"Phantasm Points Farm":false,#if phantasm points transfers to summoner
+				"Limit":3,#limit for this exact unit on field for this skill
+				"Servant Data Location":"Main",#read above
+				"Starting Buffs":[]#starting buffs
+			},
+			{#mount example
+				"Name":"Summon",
+				"Duration":3,
+				"Summon Name":"horse",
+				"Servant":false,
+				"Skills Enabled":false,
+				"One Time Skills":false,
+				"Can Use Phantasm":false,
+				"Disappear After Summoner Death":true,
+				"Mount":true,
+				"Require Riding Skill":false,
+				"Can Be Played":false,
+				"Can Attack":false,
+				"Can Evade":true,
+				"Can Defence":true,
+				"Can Parry":false,
+				"Move Points":2,
+				"Attack Points":0,
+				"Phantasm Points Farm":false,
+				"Limit":3,
+				"Servant Data Location":"Sub",
+				"Starting Buffs":[]
+			}],
+		"Cast":"Self"#ONLY SELF
+	}
+```
+
+Default values:
+
+```json
+{
+	"Name":"Summon",
+	"Duration":-1,
+	"Summon Name":"horse",#reqired
+	"Servant":false,
+	"Skills Enabled":false,
+	"One Time Skills":false,
+	"Can Use Phantasm":false,
+	"Disappear After Summoner Death":true,
+	"Mount":false,
+	"Require Riding Skill":false,
+	"Can Be Played":true,
+	"Can Attack":false,
+	"Can Evade":true,
+	"Can Defence":true,
+	"Can Parry":false,
+	"Move Points":1,
+	"Attack Points":1,
+	"Phantasm Points Farm":false,
+	"Limit":3,
+	"Servant Data Location":"Main",
+	"Starting Buffs":[]
+}
+```
+
+
+
+
 ## Detailed description and Examples
 
 <a id="absorbcurse"></a>
