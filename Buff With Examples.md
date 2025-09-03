@@ -170,6 +170,58 @@ For `"Buff Name"`, `"Attribute"`, `"Ideology"`, `"Class"`, `"Gender"`,`"Trait"`,
 }
 ```
 
+<a id="condition_cast"></a>
+### Condition Cast
+
+**Notes:** Additional field when using skill.
+
+Must contains `"Condition"` field, can be one of `"Trait"`, `"Class"`, `"Gender"`, `"Buff"`
+
+Buff is checked by it's name
+
+And then containing field with the EXACT conditon field
+```json
+"Cast Condition":{
+	"Condition":"Buff",
+	"Buff":"Blessing of Kur"
+}
+```
+
+```json
+"Cast Condition":{
+	"Condition":"Gender",
+	"Gender":"Female"
+}
+```
+
+```json
+{
+	"Buffs":[
+		{
+			"Name":"ATK Up",
+			"Duration":3,
+			"Power":3
+		},
+		{
+			"Name":"Nullify Debuff",
+			"Duration":3,
+		},
+		{
+			"Name":"Instant-Kill Immunity",
+			"Duration":3
+		},
+	],
+	"Cast":"all allies",
+	"Cast Condition":{
+		"Condition":"Buff",
+		"Buff":"Blessing of Kur"
+	}
+}
+```
+
+
+
+
 <a id="buff_absorb"></a>
 ### Absorb buff
 
