@@ -194,6 +194,8 @@ And then containing field with the EXACT conditon field
 }
 ```
 
+
+Ereshkigal's Noble Phantasm after effect example:
 ```json
 {
 	"Buffs":[
@@ -1703,7 +1705,7 @@ Currently useless
 <a id="underworldprotecc"></a>
 ### Underworldprotecc
 
-**Notes:** just black buff
+**Notes:** just blank buff
 ```json
 {
 	"Name":"Blessing of Kur",
