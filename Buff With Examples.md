@@ -117,15 +117,66 @@ TBA | To be added in future, difference from Low is that it require more time to
 <a id="dice_plus"></a>
 ### Dice +
 
-**Noted:** Increase main dice result by power when rolling specific action, one action per buff. Actions:`"Parry"`, `"Defence"`, `"Evade"`, `"Attack"`
+**Notes:** Increase main dice result by power when rolling specific action, one action per buff.
+
+Actions: `"Parry"`, `"Defence"`, `"Evade"`, `"Attack"`
 ```json
 {
 	"Name":"Dice +",
 	"Action":"Evade",
 	"Duration":3,
 	"Power":1
-},
+}
 ```
+
+<a id="dice_reroll"></a>
+### Dice Reroll
+
+**Notes:** Allows the player to re-roll the dice result does not suit the player.
+
+Actions: `"Parry"`, `"Defence"`, `"Evade"`, `"Attack"`
+
+`"Power"` field is how many rerolls player can make, default is 1
+```json
+{
+	"Name":"Dice Reroll",
+	"Action":"Evade",
+	"Duration":3,
+	"Power":1
+}
+```
+
+<a id="buffCost"></a>
+### Buff Cost
+
+[Example of usage](https://github.com/ALEKSEYR554/fate_custom_wars/blob/6fac0b8330ca24655d7af4d32fc02377aae79e25/servants/hakuno_female/hakuno_female.gd#L178)
+
+Determines cost of skill
+
+Currently supported `"Currency"`: `"NP"`, `"HP"`
+
+`"Amount"` must integer value
+
+If user does not have enought currency they have action point back
+
+```json
+"Effect":[
+	{"Buffs":[
+			{
+				"Name":"Additional Move",
+				"Duration":1,
+				"Power":1
+			}
+		],
+		"Cost":{
+			"Currency":"NP",
+			"Amount":1
+		},
+		"Cast":"Self"
+	}
+]
+```
+
 
 <a id="condition_buff"></a>
 ### Condition Buff
@@ -171,26 +222,29 @@ For `"Buff Name"`, `"Attribute"`, `"Ideology"`, `"Class"`, `"Gender"`,`"Trait"`,
 ```
 
 <a id="condition_cast"></a>
-### Condition Cast
+### Cast Condition
 
 **Notes:** Additional field when using skill.
 
-Must contains `"Condition"` field, can be one of `"Trait"`, `"Class"`, `"Gender"`, `"Buff"`
+Must contains `"Condition"` field, can be either `"All"` or `"Any"`. When "All" all conditions must be true, when "Any", at least one must be true
+
+Conditions that can be checked: `"Trait"`, `"Class"`, `"Gender"`, `"Buff"`. All valued MUST be an Array of String
 
 Buff is checked by it's name
 
 And then containing field with the EXACT conditon field
 ```json
 "Cast Condition":{
-	"Condition":"Buff",
-	"Buff":"Blessing of Kur"
+	"Condition":"All",
+	"Buff":["Blessing of Kur"]
 }
 ```
 
 ```json
 "Cast Condition":{
-	"Condition":"Gender",
-	"Gender":"Female"
+	"Condition":"Any",
+	"Gender":["Male"],
+	"Trait":["Fae"]
 }
 ```
 
@@ -215,11 +269,42 @@ Ereshkigal's Noble Phantasm after effect example:
 	],
 	"Cast":"all allies",
 	"Cast Condition":{
-		"Condition":"Buff",
-		"Buff":"Blessing of Kur"
+		"Condition":"All",
+		"Buff":["Blessing of Kur"]
 	}
 }
 ```
+
+
+
+Can be used directly in buff to make extra condition, useful when casting to single enemie/ally.
+
+Example: You want to charm single enemie in range and THEN decrese they defence regardless of they gender. We need to add `"Cast Condition"` to charm buff
+
+
+WILL BE IGNORED IF BUFF HAS `"Type"` FIELD
+```json
+{
+	"Buffs":
+	[
+		{
+			"Name":"Charm",
+			"Duration":1,
+			"Cast Condition":{
+				"Condition":"All",
+				"Gender":["Male"]
+			},
+			"Types":["Buff Negative Effect","Buff Mental Effect", "Buff Charm","Buff Charm Female", "Buff Immobilize"]
+		},
+		{
+			"Name":"DEF Down",
+			"Duration":4,
+			"Power":3
+		}
+	],
+	"Cast":"single enemie"}
+```
+
 
 
 
@@ -344,7 +429,7 @@ Default values:
 	"Mount":false,
 	"Require Riding Skill":false,
 	"Can Be Played":true,
-	"Can Attack":false,
+	"Can Attack":true,
 	"Can Evade":true,
 	"Can Defence":true,
 	"Can Parry":false,
@@ -357,6 +442,18 @@ Default values:
 }
 ```
 
+<a id="attackRestrictAgainstPlayer"></a>
+### Attack Restrict Against Player
+
+Restricts the affected player from attacking the player that applied this buff.
+
+Automatically adds new field `"player_id"` when using skill with this buff
+```json
+{
+	"Name":"Attack Restrict Against Player",
+	"Duration":6
+}
+```
 
 
 
@@ -365,7 +462,7 @@ Default values:
 <a id="absorbcurse"></a>
 ### Absorbcurse
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Absorbcurse",
@@ -377,7 +474,7 @@ Default values:
 <a id="artsupstatus"></a>
 ### Artsupstatus
 
-**Noted:**
+**Notes:**
 ```json
 {
 	"Name":"ATK Up",
@@ -389,7 +486,7 @@ Default values:
 <a id="attackdown"></a>
 ### Attackdown
 
-**Noted:** 
+**Notes:** 
 ```json
 {
 	"Name":"ATK Down",
@@ -401,7 +498,7 @@ Default values:
 <a id="attackup"></a>
 ### Attackup
 
-**Noted:** 
+**Notes:** 
 ```json
 {
 	"Name":"ATK Up",
@@ -421,7 +518,7 @@ Default values:
 <a id="avoid"></a>
 ### Avoid
 
-**Noted:**
+**Notes:**
 ```json
 {
 	"Name":"Evade",
@@ -459,7 +556,7 @@ Default values:
 <a id="buffatk"></a>
 ### Buffatk
 
-**Noted:**
+**Notes:**
 ```json
 {
 	"Name":"ATK Up",
@@ -504,7 +601,7 @@ Default values:
 <a id="burningfield"></a>
 ### Burningfield
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Burningfield",
@@ -516,7 +613,7 @@ Default values:
 <a id="burnup"></a>
 ### Burnup
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Burnup",
@@ -528,7 +625,7 @@ Default values:
 <a id="busterupstatus"></a>
 ### Busterupstatus
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Busterupstatus",
@@ -540,7 +637,7 @@ Default values:
 <a id="cardtypechange"></a>
 ### Cardtypechange
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Cardtypechange",
@@ -554,7 +651,6 @@ Default values:
 
 **Notes:** Must include `"Class"` field, must be one out of `["Saber","Archer","Lancer","Rider","Caster","Assassin","Berserker","Ruler","Avenger","Moon Cancer","Alter Ego","Foreigner","Pretender","Shielder","Beast"]` otherwise it not works and all get_player_class function calls return default servant class.
 
-Currently useless
 ```json
 {
 	"Name":"Class Change",
@@ -566,12 +662,14 @@ Currently useless
 <a id="charmstatus"></a>
 ### Charmstatus
 
-**Noted:** Not Implemented
+**Notes:** Stun enemy for duration turns
+
+If used by female then add `"Buff Charm Female"` in "Types" (like in FGO)
 ```json
 {
-	"Name":"Charmstatus",
+	"Name":"Charm",
 	"Duration":3,
-	"Power":3
+	"Types":["Buff Negative Effect","Buff Mental Effect", "Buff Charm", "Buff Immobilize"]
 }
 ```
 
@@ -590,7 +688,7 @@ Currently useless
 <a id="critchanceresup"></a>
 ### Critchanceresup
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Critchanceresup",
@@ -602,7 +700,7 @@ Currently useless
 <a id="critchndown"></a>
 ### Critchndown
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Critchndown",
@@ -614,7 +712,7 @@ Currently useless
 <a id="critdmgresdown"></a>
 ### Critdmgresdown
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Critdmgresdown",
@@ -660,7 +758,7 @@ Currently useless
 <a id="cursedmgup"></a>
 ### CurseDmgUp
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"CurseDmgUp",
@@ -672,7 +770,7 @@ Currently useless
 <a id="deathbufficon"></a>
 ### DeathBuffIcon
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"DeathBuffIcon",
@@ -684,7 +782,7 @@ Currently useless
 <a id="deathevasion"></a>
 ### DeathEvasion
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"DeathEvasion",
@@ -696,7 +794,7 @@ Currently useless
 <a id="debuffatk"></a>
 ### Debuffatk
 
-**Noted:** 
+**Notes:** 
 ```json
 {"Name":"Def Down on Attack",
 	"Trigger": "Success Attack",
@@ -718,18 +816,21 @@ Currently useless
 ### Debuffimmune
 
 **Notes:** *Can* Include optional `"Uses"` field which indicates how many buffs it can block
+
+Can include optional field `"Types To Block"` that specify buff types to block, default value present in example. It is recommended to not include it in this buff and use [Nullify Buff](#BuffBlock) instead when blocking buffs other than Debuffs
 ```json
 {
 	"Name":"Nullify Debuff",
 	"Duration":3,
-	"Uses":3
+	"Uses":3,
+	"Types To Block":["Buff Negative Effect"]# do not include
 }
 ```
 
 <a id="debuffregen"></a>
 ### Debuffregen
 
-**Noted:**
+**Notes:**
 ```json
 {"Name":"Def Down At Start Of The Turn",
 	"Trigger": "Turn Started",
@@ -830,7 +931,7 @@ Currently useless
 <a id="disablesunlightfield"></a>
 ### Disablesunlightfield
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Disablesunlightfield",
@@ -854,7 +955,7 @@ Currently useless
 <a id="eternalsleep"></a>
 ### Eternalsleep
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Eternalsleep",
@@ -877,7 +978,7 @@ Currently useless
 <a id="gainstars"></a>
 ### GainStars
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"GainStars",
@@ -901,7 +1002,7 @@ Currently useless
 <a id="gutsstatus"></a>
 ### Gutsstatus
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Gutsstatus",
@@ -925,7 +1026,7 @@ Currently useless
 <a id="healdown"></a>
 ### Healdown
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Healdown",
@@ -969,7 +1070,7 @@ Currently useless
 <a id="hitcountup"></a>
 ### Hitcountup
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Hitcountup",
@@ -992,7 +1093,7 @@ Currently useless
 <a id="hpregen"></a>
 ### Hpregen
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Restore HP Each Turn",
@@ -1037,7 +1138,7 @@ Currently useless
 <a id="instakillimmunity"></a>
 ### Instakillimmunity
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Instant-Kill Immunity",
@@ -1049,7 +1150,7 @@ Currently useless
 <a id="instapowerdown"></a>
 ### Instapowerdown
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Instapowerdown",
@@ -1061,7 +1162,7 @@ Currently useless
 <a id="instapowerup"></a>
 ### Instapowerup
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Instapowerup",
@@ -1073,7 +1174,7 @@ Currently useless
 <a id="instaresistdown"></a>
 ### Instaresistdown
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Instaresistdown",
@@ -1085,7 +1186,7 @@ Currently useless
 <a id="instaresistup"></a>
 ### Instaresistup
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Instaresistup",
@@ -1119,7 +1220,7 @@ Currently useless
 <a id="livingflame"></a>
 ### Livingflame
 
-**Noted:** 
+**Notes:** 
 ```json
 
 {"Name":"Living Flame",
@@ -1147,7 +1248,7 @@ Currently useless
 <a id="markofsin"></a>
 ### Markofsin
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Markofsin",
@@ -1159,7 +1260,7 @@ Currently useless
 <a id="masterskillvalueup"></a>
 ### Masterskillvalueup
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Masterskillvalueup",
@@ -1248,7 +1349,7 @@ Currently useless
 <a id="npcardtypechange"></a>
 ### Npcardtypechange
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Npcardtypechange",
@@ -1298,7 +1399,7 @@ Currently useless
 <a id="npdamagetypechange"></a>
 ### Npdamagetypechange
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Npdamagetypechange",
@@ -1310,7 +1411,7 @@ Currently useless
 <a id="npdmgupboost"></a>
 ### Npdmgupboost
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Npdmgupboost",
@@ -1322,7 +1423,7 @@ Currently useless
 <a id="npgainturn"></a>
 ### Npgainturn
 
-**Noted:** 
+**Notes:** 
 ```json
 {
 	"Name":"NP Gain Each Turn",
@@ -1404,7 +1505,7 @@ Currently useless
 <a id="npseal"></a>
 ### Npseal
 
-**Noted:** Owner cant use phantasm
+**Notes:** Owner cant use phantasm
 ```json
 {
 	"Name":"NP Seal",
@@ -1416,7 +1517,7 @@ Currently useless
 <a id="orderchangeeffect"></a>
 ### Orderchangeeffect
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Orderchangeeffect",
@@ -1442,7 +1543,7 @@ Currently useless
 <a id="poisonup"></a>
 ### Poisonup
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Poisonup",
@@ -1454,7 +1555,7 @@ Currently useless
 <a id="powerup"></a>
 ### Powerup
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Powerup",
@@ -1510,24 +1611,39 @@ Currently useless
 <a id="resistancedown"></a>
 ### Resistancedown
 
-**Noted:** Not Implemented
+**Notes:** Disable owner's resistance to buff types from `"Types"` field
+
+When owner also has "Resistance For Buff", owner still gets buff
+
+"Nullify Buff" and "Nullify Debuff" are stronger and will be prioritized
+
+WILL BE IGNORED IF BUFF HAS `"Type"` FIELD
 ```json
 {
-	"Name":"Resistancedown",
+	"Name":"Disable Resistance For Buff",
 	"Duration":3,
-	"Power":3
+	"Types":["Buff Mental Effect"]
 }
 ```
 
 <a id="resistanceup"></a>
 ### Resistanceup
 
-**Noted:** Not Implemented
+**Notes:** Gives owner resistance to buff types from `"Types"` field
+
+*Can* Include `"Uses"` field which indicates how many buffs it can block
+
+When owner also has `"Disable Resistance For Buff"`, owner still gets buff
+
+"Nullify Buff" and "Nullify Debuff" are stronger and will be prioritized
+
+WILL BE IGNORED IF BUFF HAS `"Type"` FIELD
 ```json
 {
-	"Name":"Resistanceup",
+	"Name":"Resistance For Buff",
+	"Uses":3,
 	"Duration":3,
-	"Power":3
+	"Types":["Buff Mental Effect"]
 }
 ```
 
@@ -1545,7 +1661,7 @@ Currently useless
 <a id="skillrankup"></a>
 ### Skillrankup
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Skillrankup",
@@ -1568,7 +1684,7 @@ Currently useless
 <a id="sleep"></a>
 ### Sleep
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Sleep",
@@ -1580,7 +1696,7 @@ Currently useless
 <a id="specialinvincible"></a>
 ### Specialinvincible
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Specialinvincible",
@@ -1592,7 +1708,7 @@ Currently useless
 <a id="starabsoprtdown"></a>
 ### Starabsoprtdown
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Starabsoprtdown",
@@ -1604,7 +1720,7 @@ Currently useless
 <a id="stargaindown"></a>
 ### Stargaindown
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Stargaindown",
@@ -1616,7 +1732,7 @@ Currently useless
 <a id="stargainturn"></a>
 ### Stargainturn
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Stargainturn",
@@ -1628,7 +1744,7 @@ Currently useless
 <a id="stargainup"></a>
 ### Stargainup
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Stargainup",
@@ -1640,7 +1756,7 @@ Currently useless
 <a id="statusdown"></a>
 ### Statusdown
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Statusdown",
@@ -1652,7 +1768,7 @@ Currently useless
 <a id="statusup"></a>
 ### Statusup
 
-**Noted:** Not Implemented
+**Notes:** Not Implemented
 ```json
 {
 	"Name":"Statusup",
@@ -1664,7 +1780,7 @@ Currently useless
 <a id="stunstatus"></a>
 ### Stunstatus
 
-**Noted:** Firtly checking paralysis status and THEN buffs duration reduced
+**Notes:** Firtly checking paralysis status and THEN buffs duration reduced
 ```json
 {
 	"Name":"Paralysis",
